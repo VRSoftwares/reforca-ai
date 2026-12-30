@@ -1,0 +1,633 @@
+{
+ "20261216-chapecoense-tres": {
+  "c": [
+   "CHA",
+   "NAU",
+   "VIL"
+  ],
+  "d": "2026-12-16",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "América-MG",
+    "n": "Parede"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral-direito tem 33 anos e o volante, de 21, chega por empréstimo. O atacante Guilherme Parede completa a lista.",
+  "s": "fechado",
+  "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
+ },
+ "20261223-allan-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-23",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Allan"
+   }
+  ],
+  "o": 0,
+  "r": "O contrato do volante termina em 31 de dezembro. Ele quer voltar à Europa, mas disse não ter proposta concreta.",
+  "s": "especulado",
+  "t": "Allan confirma que deixa o Botafogo",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/allan-confirma-saida-botafogo-meu-ciclo-chegou-fim/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 69140,
+    "n": "Allan",
+    "para": ""
+   }
+  ]
+ },
+ "20261223-santos-renovacoes": {
+  "c": [
+   "SAN"
+  ],
+  "d": "2026-12-23",
+  "f": "Revista Oeste",
+  "j": [
+   {
+    "k": "SAN",
+    "n": "Neymar"
+   },
+   {
+    "k": "SAN",
+    "n": "Arthur Melo"
+   }
+  ],
+  "o": 1,
+  "r": "Neymar fica até o fim de 2027, Arthur até 2028 e Everton até 2029. O clube anunciou os três em dezembro.",
+  "s": "renovacao",
+  "t": "Santos renova com Neymar, Arthur Melo e Everton",
+  "u": "https://revistaoeste.com/esporte/mercado-da-bola-do-santos-2027-contratacoes-quem-chega-e-quem-sai/",
+  "v": [
+   {
+    "de": "SAN",
+    "id": 63007,
+    "n": "Neymar",
+    "para": "SAN"
+   },
+   {
+    "de": "SAN",
+    "id": 90532,
+    "n": "Arthur Melo",
+    "para": "SAN"
+   },
+   {
+    "de": "SAN",
+    "id": 86757,
+    "n": "Everton",
+    "para": "SAN"
+   }
+  ]
+ },
+ "20261224-goias-carius": {
+  "c": [
+   "GOI",
+   "VIL",
+   "CRB"
+  ],
+  "d": "2026-12-24",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "Igor Cariús"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral de 33 anos subiu com o Vila Nova e assina até dezembro de 2027. O zagueiro Fábio Alemão e o meia Jean Lucas já tinham sido anunciados.",
+  "s": "fechado",
+  "t": "Igor Cariús é mais um reforço do Goiás",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/ex-atletico-e-vila-igor-carius-se-junta-a-fabio-alemao-e-jean-lucas-como-reforcos-no-goias/"
+ },
+ "20261227-atletico-go-tres": {
+  "c": [
+   "ACG",
+   "CHA",
+   "JUV",
+   "VIL"
+  ],
+  "d": "2026-12-27",
+  "f": "Mais Goiás",
+  "o": 0,
+  "r": "Bruno Matias, Ray Breno e Elias estão acertados. O clube só anuncia depois de resolver uma punição da Fifa que impede registros.",
+  "s": "assinar",
+  "t": "Atlético-GO acerta três empréstimos, mas espera liberação",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/atletico-go/atletico-acertou-tres-contratacoes-para-2027-vej-novos-reforcos/",
+  "v": [
+   {
+    "de": "CHA",
+    "n": "Bruno Matias",
+    "para": "ACG",
+    "z": "VOL"
+   },
+   {
+    "de": "VAS",
+    "id": 50001021,
+    "n": "Ray Breno",
+    "para": "ACG",
+    "z": "VO2"
+   },
+   {
+    "de": "VIL",
+    "id": 99034,
+    "n": "Elias",
+    "para": "ACG",
+    "z": "LD"
+   }
+  ]
+ },
+ "20261227-nuno-moreira-vasco": {
+  "c": [
+   "VAS"
+  ],
+  "d": "2026-12-27",
+  "f": "Brasileirao.com.br",
+  "j": [
+   {
+    "k": "VAS",
+    "n": "Nuno Moreira"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante de 27 anos ainda precisa assinar com o clube mexicano. O Vasco mantém uma parte dos direitos econômicos.",
+  "s": "assinar",
+  "t": "Vasco acerta a venda de Nuno Moreira ao Santos Laguna",
+  "u": "https://www.brasileirao.com.br/vasco-nuno-moreira-santos-laguna",
+  "v": [
+   {
+    "de": "VAS",
+    "id": 142279,
+    "n": "Nuno Moreira",
+    "para": "Santos Laguna",
+    "x": "US$ 2 milhões"
+   }
+  ]
+ },
+ "20261227-santa-cruz-onze": {
+  "c": [
+   "STA",
+   "CRB",
+   "CEA",
+   "ATH",
+   "CUI"
+  ],
+  "d": "2026-12-27",
+  "f": "Diario de Pernambuco",
+  "j": [
+   {
+    "k": "América-MG",
+    "n": "R. Silva"
+   }
+  ],
+  "o": 1,
+  "r": "O zagueiro de 34 anos estava no América-MG. Matheus Albino, Ricardo Graça, Sávio e Kauan Lindes também estão na lista.",
+  "s": "fechado",
+  "t": "Santa Cruz chega a onze reforços com Ricardo Silva",
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732565-santa-cruz-ricardo-silva-e-o-11-reforco-do-tricolor-para-a-temporada-2027.html"
+ },
+ "20261228-barletta-sport": {
+  "c": [
+   "SPT"
+  ],
+  "d": "2026-12-28",
+  "f": "Folha PE",
+  "j": [
+   {
+    "k": "SPT",
+    "n": "Barletta"
+   }
+  ],
+  "o": 0,
+  "r": "O presidente eleito Paulo Bivar disse que faltam alguns detalhes para a venda do atacante ao clube da MLS.",
+  "s": "negociando",
+  "t": "Sport negocia Chrystian Barletta com o Houston Dynamo",
+  "u": "https://www.folhape.com.br/esportes/sport-negocia-venda-de-barletta-para-o-houston-dynamo-da-mls/531972/",
+  "v": [
+   {
+    "de": "SPT",
+    "id": 9000005,
+    "n": "Barletta",
+    "para": "Houston Dynamo"
+   }
+  ]
+ },
+ "20261228-benedetti-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-28",
+  "f": "La Nación",
+  "j": [
+   {
+    "k": "Estudiantes",
+    "n": "Benedetti",
+    "z": "LE"
+   }
+  ],
+  "o": 0,
+  "r": "O lateral de 25 anos vem do Estudiantes por um ano, com opção de compra de 70% por € 1,5 milhão. Os clubes trocam documentos. Apuração de César Luis Merlo.",
+  "s": "assinar",
+  "t": "Botafogo acerta empréstimo do lateral Gastón Benedetti",
+  "troca": [
+   "Botafogo avança por Gastón Benedetti e olha para Crystopher"
+  ],
+  "u": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/",
+  "v": [
+   {
+    "de": "Estudiantes",
+    "id": 30094114,
+    "n": "Gastón Benedetti",
+    "para": "BOT",
+    "x": "€ 150 mil",
+    "z": "LE"
+   }
+  ]
+ },
+ "20261228-crystopher-botafogo": {
+  "c": [
+   "BOT",
+   "CRB"
+  ],
+  "d": "2026-12-28",
+  "f": "Diário do Grande ABC",
+  "j": [
+   {
+    "k": "CRB",
+    "n": "Crystopher"
+   }
+  ],
+  "o": 0,
+  "r": "A negociação pelo meia ainda está no começo.",
+  "s": "negociando",
+  "t": "Botafogo conversa por Crystopher, destaque do CRB",
+  "u": "https://www.dgabc.com.br/Noticia/4376742/botafogo-avanca-por-lateral-argentino-e-negocia-com-destaque-da-serie-b",
+  "v": [
+   {
+    "de": "CRB",
+    "id": 9000017,
+    "n": "Crystopher",
+    "para": "BOT"
+   }
+  ]
+ },
+ "20261228-kanu-sao-paulo": {
+  "c": [
+   "SAO",
+   "BAH"
+  ],
+  "d": "2026-12-28",
+  "f": "ABCD Jornal",
+  "j": [
+   {
+    "k": "BAH",
+    "n": "Kanu"
+   }
+  ],
+  "o": 1,
+  "r": "Ele assina até o fim de 2028. O Bahia libera sem custo agora e pode receber depois, se metas forem cumpridas.",
+  "s": "fechado",
+  "t": "São Paulo confirma o zagueiro Kanu, do Bahia",
+  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/28/kanu-e-jogador-do-sao-paulo-ate-o-final-de-2028"
+ },
+ "20261228-marcal-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-28",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Marçal"
+   }
+  ],
+  "o": 0,
+  "r": "O lateral e zagueiro tem 37 anos e contrato até o fim de dezembro. Apuração do Canal do Medeiros.",
+  "s": "especulado",
+  "t": "Marçal também não deve renovar com o Botafogo",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/mais-um-saida-botafogo-nao-vai-renovar-marcal/",
+  "v": [
+   {
+    "de": "BOT",
+    "n": "Marçal",
+    "para": ""
+   }
+  ]
+ },
+ "20261228-montoro-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-28",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Montoro"
+   }
+  ],
+  "o": 0,
+  "r": "O Botafogo espera vender o meia de 19 anos por cerca de 25 milhões de euros. Apuração de Thiago Grachet e Wellington Arruda.",
+  "s": "especulado",
+  "t": "Napoli e River Plate disputam Montoro, do Botafogo",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/napoli-river-plate-frente-briga-alvaro-montoro-botafogo/",
+  "v": [
+   {
+    "de": "BOT",
+    "n": "Montoro",
+    "para": "Napoli ou River Plate"
+   }
+  ]
+ },
+ "20261229-alex-telles-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-29",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Alex Telles"
+   }
+  ],
+  "o": 0,
+  "r": "O clube quer manter o lateral na Série B com salário menor. O contrato dele vai até 2028. Apuração do ge, repercutida pelo FogãoNET.",
+  "s": "negociando",
+  "t": "Botafogo pede redução salarial a Alex Telles",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-negocia-alex-telles-reducao-salarial-antecipa-benedetti/"
+ },
+ "20261229-andre-napoli": {
+  "c": [
+   "COR"
+  ],
+  "d": "2026-12-29",
+  "f": "Correio Braziliense",
+  "j": [
+   {
+    "k": "COR",
+    "n": "André"
+   }
+  ],
+  "o": 0,
+  "r": "Os exames do volante de 20 anos estão marcados para quarta-feira, 30. Os clubes ainda não anunciaram a venda.",
+  "s": "assinar",
+  "t": "André viaja à Itália para exames e assinatura com o Napoli",
+  "troca": [
+   "Corinthians acerta a venda de André ao Napoli"
+  ],
+  "u": "https://1news.correiobraziliense.com.br/noticia/917310/esportes/andre-embarca-para-fechar-com-clube-italiano-e-corinthians-espera-o-pix-29122026",
+  "v": [
+   {
+    "de": "COR",
+    "id": 145744,
+    "n": "André",
+    "para": "Napoli",
+    "x": "€ 13 milhões"
+   }
+  ]
+ },
+ "20261229-artur-botafogo": {
+  "c": [
+   "BOT",
+   "SAO"
+  ],
+  "d": "2026-12-29",
+  "f": "Itatiaia",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "Artur"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante avisou nas redes sociais que não segue no São Paulo. O contrato com o Botafogo vai até 2029, e o próximo passo está indefinido.",
+  "s": "especulado",
+  "t": "Artur se despede do São Paulo e retorna ao Botafogo",
+  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/"
+ },
+ "20261229-danilo-palmeiras": {
+  "c": [
+   "PAL",
+   "BOT"
+  ],
+  "d": "2026-12-29",
+  "f": "Correio Braziliense",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Danilo"
+   }
+  ],
+  "o": 0,
+  "r": "O Palmeiras oferece € 15 milhões mais o meia Rômulo e não quer subir muito. O Botafogo ainda não aceitou.",
+  "s": "negociando",
+  "t": "Palmeiras e Botafogo travam na negociação por Danilo",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917278/esportes/e-agora-palmeiras-define-limite-e-espera-volante-no-mercado-da-bola-29122026",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 107231,
+    "n": "Danilo",
+    "para": "PAL"
+   }
+  ]
+ },
+ "20261229-gabigol-santos": {
+  "c": [
+   "SAN",
+   "CRU"
+  ],
+  "d": "2026-12-29",
+  "f": "TV Sim Brasil",
+  "j": [
+   {
+    "k": "SAN",
+    "n": "Gabigol"
+   }
+  ],
+  "o": 0,
+  "r": "O acordo é verbal e vale por 2027. A compra por € 5 milhões vira obrigatória se ele jogar 60% das partidas. Apuração do UOL.",
+  "s": "assinar",
+  "t": "Santos e Cruzeiro acertam novo empréstimo de Gabigol",
+  "troca": [
+   "Santos fica perto de manter Gabigol por mais um ano"
+  ],
+  "u": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/29/santos-cruzeiro-acertam-renovar-emprestimo-gabigol",
+  "v": [
+   {
+    "de": "CRU",
+    "n": "Gabigol",
+    "para": "SAN"
+   }
+  ]
+ },
+ "20261229-leo-vieira-bahia": {
+  "c": [
+   "BAH"
+  ],
+  "d": "2026-12-29",
+  "f": "A Tarde",
+  "j": [
+   {
+    "k": "BAH",
+    "n": "Léo Vieira"
+   }
+  ],
+  "o": 1,
+  "r": "O contrato terminaria agora em dezembro. Ele segue no clube enquanto se recupera de lesão no joelho.",
+  "s": "renovacao",
+  "t": "Bahia renova com o goleiro Léo Vieira até o fim de 2027",
+  "u": "https://atarde.com.br/esportes/ecbahia/bahia-acerta-renovacao-de-contrato-com-leo-vieira-ate-o-fim-de-2027-1414346",
+  "v": [
+   {
+    "de": "BAH",
+    "id": 71043,
+    "n": "Léo Vieira",
+    "para": "BAH"
+   }
+  ]
+ },
+ "20261229-matheus-goncalves-vasco": {
+  "c": [
+   "VAS"
+  ],
+  "d": "2026-12-29",
+  "f": "Brasileirao.com.br",
+  "j": [
+   {
+    "k": "Al-Ahli",
+    "n": "M. Gonçalves"
+   }
+  ],
+  "o": 0,
+  "r": "O Vasco quer empréstimo com compra obrigatória por metas, e o Al-Ahli prioriza vender. Há reunião marcada para 6 de janeiro. Apuração de Venê Casagrande e Pablo Ramadas.",
+  "s": "especulado",
+  "t": "Matheus Gonçalves prefere o Vasco para voltar ao Brasil",
+  "u": "https://www.brasileirao.com.br/matheus-goncalves-vasco-emprestimo"
+ },
+ "20261229-pedrao-inter": {
+  "c": [
+   "INT"
+  ],
+  "d": "2026-12-29",
+  "f": "Zona Mista",
+  "j": [
+   {
+    "k": "Maccabi Haifa",
+    "n": "Pedrão"
+   }
+  ],
+  "o": 0,
+  "r": "Ele tem 29 anos e jogou no Maccabi Haifa, de Israel. O clube ainda não apresentou o jogador. Apuração de Venê Casagrande.",
+  "s": "especulado",
+  "t": "Zagueiro Pedrão teria assinado com o Inter por um ano",
+  "u": "https://zonamista.com.br/apos-novos-exames-pedrao-assina-contrato-com-o-inter-informa-jornalista/"
+ },
+ "20261229-tiquinho-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-29",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Tiquinho"
+   }
+  ],
+  "o": 0,
+  "r": "O clube decidiu não renovar com o atacante de 35 anos, que fica livre no mercado. Ele disse à ESPN que não esperava, mas aceita a decisão.",
+  "s": "especulado",
+  "t": "Tiquinho Soares deixa o Botafogo no fim do contrato",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/tiquinho-soares-botafogo-nao-renovar-nao-esperava-triste/",
+  "v": [
+   {
+    "de": "BOT",
+    "n": "Tiquinho",
+    "para": ""
+   }
+  ]
+ },
+ "20261229-vina-flamengo": {
+  "c": [
+   "FLA",
+   "CRU"
+  ],
+  "d": "2026-12-29",
+  "f": "Lance!",
+  "j": [
+   {
+    "k": "CRU",
+    "n": "Viña"
+   }
+  ],
+  "o": 1,
+  "r": "O empréstimo terminou e não houve acerto salarial para ele ficar. O contrato com o Flamengo vai até o fim de 2028.",
+  "s": "fechado",
+  "t": "Cruzeiro confirma saída de Viña, que volta ao Flamengo",
+  "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-confirma-saida-de-matias-vina-que-volta-ao-flamengo.html"
+ },
+ "20261229-vinicius-novorizontino": {
+  "c": [
+   "NOV",
+   "NAU"
+  ],
+  "d": "2026-12-29",
+  "f": "Diario de Pernambuco",
+  "j": [
+   {
+    "k": "NAU",
+    "n": "Vinícius"
+   }
+  ],
+  "o": 1,
+  "r": "O atacante de 33 anos obteve liminar para sair do Náutico, alegando salários atrasados. O caso ainda terá decisão final.",
+  "s": "fechado",
+  "t": "Novorizontino anuncia Vinícius, que rescindiu com o Náutico",
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732716-apos-rescindir-com-o-nautico-atacante-vinicius-e-anunciado-pela-furia-novorizontino.html",
+  "v": [
+   {
+    "de": "NAU",
+    "id": 9000014,
+    "n": "Vinícius",
+    "para": "NOV"
+   }
+  ]
+ },
+ "20261229-volpi-bragantino": {
+  "c": [
+   "RBB"
+  ],
+  "d": "2026-12-29",
+  "f": "Red Bull Bragantino",
+  "j": [
+   {
+    "k": "RBB",
+    "n": "Tiago Volpi"
+   }
+  ],
+  "o": 1,
+  "r": "O goleiro tinha acertado a renovação, mas aceitou uma proposta do Oriente Médio. O clube confirmou a saída, e o novo time não foi revelado.",
+  "s": "fechado",
+  "t": "Tiago Volpi deixa o Bragantino e vai para a Arábia Saudita",
+  "u": "https://redbullbragantino.com/br-pt/noticias/nota-oficial-saida-tiago-volpi",
+  "v": [
+   {
+    "de": "RBB",
+    "id": 72018,
+    "n": "Tiago Volpi",
+    "para": "Arábia Saudita",
+    "z": "GOL"
+   }
+  ]
+ }
+}

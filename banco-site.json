@@ -1,0 +1,79 @@
+{
+ "em": "2026-12-30T03:12:00Z",
+ "les": [
+  {
+   "fora": 1,
+   "id": 114405
+  },
+  {
+   "d": "2026-12-14",
+   "f": "Terra",
+   "id": 105531,
+   "l": "Cirurgia de hérnia inguinal, em dezembro",
+   "p": "Esperado no início de 2027, sem data oficial",
+   "u": "https://www.terra.com.br/esportes/corinthians/corinthians-matheus-bidu-passa-por-cirurgia-e-fara-tratamento-nas-ferias,37d31e109015835fac962f3be3c97ccahr94vex5.html"
+  },
+  {
+   "d": "2026-08-03",
+   "f": "O Povo",
+   "id": 50015024,
+   "l": "Ligamento cruzado e menisco do joelho direito, operado em agosto",
+   "p": "Sem prazo informado",
+   "u": "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/08/03/pedro-gilmar-do-ceara-passa-por-cirurgia-de-reconstrucao-do-ligamento-do-joelho.html"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "Bolavip",
+   "id": 91706,
+   "l": "Menisco do joelho esquerdo, com cirurgia prevista para as férias",
+   "p": "Segunda quinzena de fevereiro de 2027, segundo a imprensa",
+   "u": "https://br.bolavip.com/gremio/marlon-cirurgia-joelho-pre-temporada-gremio"
+  }
+ ],
+ "movs": [
+  {
+   "d": "2026-12-29",
+   "f": "Lance!",
+   "id": 98974,
+   "kc": "b",
+   "ks": "e",
+   "para": "FLA",
+   "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-confirma-saida-de-matias-vina-que-volta-ao-flamengo.html"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "Itatiaia",
+   "id": 95799,
+   "kc": "b",
+   "ks": "e",
+   "para": "BOT",
+   "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/"
+  },
+  {
+   "d": "2026-12-28",
+   "f": "FogãoNET",
+   "id": 84042,
+   "ks": "f",
+   "para": "FORA",
+   "u": "https://www.fogaonet.com/noticias-do-botafogo/tiquinho-soares-botafogo-nao-renovar-nao-esperava-triste/"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "Diario de Pernambuco",
+   "id": 9000014,
+   "kc": "l",
+   "ks": "r",
+   "o": "NAU",
+   "para": "NOV",
+   "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732716-apos-rescindir-com-o-nautico-atacante-vinicius-e-anunciado-pela-furia-novorizontino.html"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "FogãoNET",
+   "id": 69140,
+   "ks": "f",
+   "para": "FORA",
+   "u": "https://www.fogaonet.com/noticias-do-botafogo/allan-confirma-saida-botafogo-meu-ciclo-chegou-fim/"
+  }
+ ]
+}
