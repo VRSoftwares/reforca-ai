@@ -1,5 +1,5 @@
 {
- "em": "2026-12-30T03:12:00Z",
+ "em": "2026-12-30T03:30:00Z",
  "les": [
   {
    "fora": 1,
@@ -74,6 +74,44 @@
    "ks": "f",
    "para": "FORA",
    "u": "https://www.fogaonet.com/noticias-do-botafogo/allan-confirma-saida-botafogo-meu-ciclo-chegou-fim/"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "Tribuna do Sertão",
+   "id": 93637,
+   "kc": "l",
+   "ks": "f",
+   "o": "CHA",
+   "para": "CRB",
+   "u": "https://tribunadosertao.com.br/esportes/2026/12/29/1055340-bruno-tubarao-chega-ao-crb-e-disputara-a-lateral-direita-com-leo-maia-em-2027"
+  },
+  {
+   "d": "2026-12-26",
+   "f": "Itatiaia",
+   "id": 130414,
+   "kc": "d",
+   "ks": "d",
+   "para": "CRB",
+   "u": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/meia-do-atletico-e-anunciado-como-reforco-de-clube-da-serie-b/"
+  },
+  {
+   "d": "2026-12-27",
+   "f": "NN1",
+   "id": 30068440,
+   "kc": "l",
+   "ks": "f",
+   "o": "CRI",
+   "para": "CRB",
+   "u": "https://nn1.com.br/2026/12/27/crb-anuncia-atacante-diego-goncalves-ex-criciuma-para-a-temporada-de-2027"
+  },
+  {
+   "d": "2026-12-28",
+   "f": "Diario de Pernambuco",
+   "id": 50002028,
+   "kc": "l",
+   "ks": "f",
+   "para": "NAU",
+   "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732584-nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.html"
   }
  ]
 }

@@ -193,6 +193,34 @@
   "t": "Santa Cruz chega a onze reforços com Ricardo Silva",
   "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732565-santa-cruz-ricardo-silva-e-o-11-reforco-do-tricolor-para-a-temporada-2027.html"
  },
+ "20261228-anderson-jesus-nautico": {
+  "c": [
+   "NAU",
+   "VIL"
+  ],
+  "d": "2026-12-28",
+  "f": "Diario de Pernambuco",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "A. Jesus"
+   }
+  ],
+  "o": 1,
+  "r": "Ele tem 31 anos, não renovou com o Vila Nova e fica no Recife até novembro de 2027.",
+  "s": "fechado",
+  "t": "Náutico anuncia o zagueiro Anderson Jesus, ex-Vila Nova",
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732584-nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.html",
+  "v": [
+   {
+    "de": "VIL",
+    "id": 50002028,
+    "n": "Anderson Jesus",
+    "para": "NAU",
+    "z": "ZD"
+   }
+  ]
+ },
  "20261228-barletta-sport": {
   "c": [
    "SPT"
@@ -413,6 +441,81 @@
   "s": "especulado",
   "t": "Artur se despede do São Paulo e retorna ao Botafogo",
   "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/"
+ },
+ "20261229-basso-vila-nova": {
+  "c": [
+   "VIL",
+   "CUI"
+  ],
+  "d": "2026-12-29",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "CUI",
+    "n": "João Basso"
+   }
+  ],
+  "o": 0,
+  "r": "Ele tem 29 anos e está livre depois de sair do Cuiabá. A tendência é um contrato de duas temporadas. Apuração do Transferências 24H.",
+  "s": "negociando",
+  "t": "Vila Nova negocia com o zagueiro João Basso",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/vila-nova-tenta-contratacao-zagueiro-campeao-serie-b-santos/",
+  "v": [
+   {
+    "de": "CUI",
+    "id": 50013009,
+    "n": "João Basso",
+    "para": "VIL",
+    "z": "ZD"
+   }
+  ]
+ },
+ "20261229-crb-tres": {
+  "c": [
+   "CRB",
+   "CHA",
+   "CRI"
+  ],
+  "d": "2026-12-29",
+  "f": "Diário Goianiense",
+  "j": [
+   {
+    "k": "CHA",
+    "n": "B. Tubarão"
+   },
+   {
+    "k": "CHA",
+    "n": "Robert"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral e o meia estavam na Chapecoense, e o atacante defendia o Criciúma. O clube já anunciou os três.",
+  "s": "fechado",
+  "t": "CRB traz Bruno Tubarão, Robert e Diego Gonçalves",
+  "u": "https://www.diariogoianiense.com.br/noticia/adversario-de-goias-e-atletico-na-serie-b-crb-contrata-tecnico-e-reforcos",
+  "v": [
+   {
+    "de": "CHA",
+    "id": 93637,
+    "n": "Bruno Tubarão",
+    "para": "CRB",
+    "z": "LD"
+   },
+   {
+    "de": "CHA",
+    "id": 130414,
+    "n": "Robert",
+    "para": "CRB",
+    "z": "MC"
+   },
+   {
+    "de": "CRI",
+    "id": 30068440,
+    "n": "Diego Gonçalves",
+    "para": "CRB",
+    "z": "PD"
+   }
+  ]
  },
  "20261229-danilo-palmeiras": {
   "c": [
