@@ -176,6 +176,28 @@
    }
   ]
  },
+ "20261222-jamerson-vitoria": {
+  "c": [
+   "VIT",
+   "CFC"
+  ],
+  "d": "2026-12-22",
+  "f": "Folha de Curitiba",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Jamerson"
+   }
+  ],
+  "o": 0,
+  "r": "O negócio seria de cerca de R$ 2,5 milhões e falta assinar. Apuração de Heider Mota, da Arena Rubro-Negra.",
+  "s": "assinar",
+  "t": "Vitória acerta com o Coritiba a compra de Jamerson",
+  "troca": [
+   "Vitória tenta segurar Jamerson e Diego Tarzia"
+  ],
+  "u": "https://folhadecuritiba.com.br/coritiba-venda-jamerson-vitoria"
+ },
  "20261222-patrick-sao-paulo": {
   "c": [
    "SAO",
@@ -401,6 +423,34 @@
     "n": "Raylan",
     "para": "VIT",
     "z": "LD"
+   }
+  ]
+ },
+ "20261225-cristiano-vila-nova": {
+  "c": [
+   "VIL",
+   "ACG"
+  ],
+  "d": "2026-12-25",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "ACG",
+    "n": "Cristiano"
+   }
+  ],
+  "o": 0,
+  "r": "Ele vem por empréstimo do Noroeste e só se apresenta depois do Campeonato Paulista.",
+  "s": "assinar",
+  "t": "Vila Nova acerta com Cristiano, volante que estava no Atlético-GO",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/vila-nova-acerta-contratacao-volante-titula-atletico-2026/",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 50005015,
+    "n": "Cristiano",
+    "para": "VIL",
+    "z": "VO2"
    }
   ]
  },
@@ -757,6 +807,32 @@
    }
   ]
  },
+ "20261228-marins-atletico-go": {
+  "c": [
+   "ACG"
+  ],
+  "d": "2026-12-28",
+  "f": "Diário Goianiense",
+  "j": [
+   {
+    "k": "ACG",
+    "n": "G. Marins"
+   }
+  ],
+  "o": 0,
+  "r": "Ele tem 24 anos e jogava no Farul, da Romênia. Uma punição da Fifa ainda impede o clube de registrar reforços.",
+  "s": "assinar",
+  "t": "Atlético-GO fecha com o zagueiro Gustavo Marins",
+  "u": "https://www.diariogoianiense.com.br/noticia/atletico-go-anuncia-zagueiro-gustavo-marins-como-o-quarto-reforco-para-2027",
+  "v": [
+   {
+    "de": "Farul",
+    "n": "Gustavo Marins",
+    "para": "ACG",
+    "z": "ZAG"
+   }
+  ]
+ },
  "20261228-montoro-botafogo": {
   "c": [
    "BOT"
@@ -836,6 +912,24 @@
     "z": "GOL"
    }
   ]
+ },
+ "20261228-tarzia-vitoria": {
+  "c": [
+   "VIT"
+  ],
+  "d": "2026-12-28",
+  "f": "Bahia Notícias",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Tarzia"
+   }
+  ],
+  "o": 0,
+  "r": "O clube conversa para manter o jogador em 2027. Ainda não há acordo.",
+  "s": "negociando",
+  "t": "Vitória tenta segurar o atacante Diego Tarzia",
+  "u": "https://www.bahianoticias.com.br/esportes/vitoria/31918-vai-e-vem-do-vitoria-veja-quem-chega-quem-sai-e-quem-negocia-com-o-leao-para-2027"
  },
  "20261229-alex-telles-botafogo": {
   "c": [
