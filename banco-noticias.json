@@ -329,6 +329,33 @@
    }
   ]
  },
+ "20261223-vitinho-atletico-mg": {
+  "c": [
+   "CAM",
+   "INT"
+  ],
+  "d": "2026-12-23",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "INT",
+    "n": "Vitinho"
+   }
+  ],
+  "o": 0,
+  "r": "Os clubes ainda precisam definir o modelo do negócio, se venda ou empréstimo. Apuração de Lucas Collar.",
+  "s": "interesse",
+  "t": "Atlético-MG avalia a contratação de Vitinho, do Inter",
+  "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/atletico-mg-pode-buscar-reforco-no-elenco-do-internacional,2f049d9975475fbdfdbf42ba4be5d79e0mfpf1jn.html",
+  "v": [
+   {
+    "de": "INT",
+    "id": 101960,
+    "n": "Vitinho",
+    "para": "CAM"
+   }
+  ]
+ },
  "20261224-goias-carius": {
   "c": [
    "GOI",
@@ -439,6 +466,33 @@
     "n": "Elias",
     "para": "ACG",
     "z": "LD"
+   }
+  ]
+ },
+ "20261227-higor-luiz-sao-paulo": {
+  "c": [
+   "SAO",
+   "VIL"
+  ],
+  "d": "2026-12-27",
+  "f": "Diário da Manhã",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "Higor Luiz"
+   }
+  ],
+  "o": 0,
+  "r": "O clube procurou o jogador e pode fazer proposta. A ida de Maílton para Goiânia pode ajudar no negócio.",
+  "s": "interesse",
+  "t": "São Paulo mira Higor Luiz, lateral do Vila Nova",
+  "u": "https://www.dm.com.br/esportes/higor-luiz-vila-nova-sao-paulo-2027/",
+  "v": [
+   {
+    "de": "VIL",
+    "id": 50002005,
+    "n": "Higor Luiz",
+    "para": "SAO"
    }
   ]
  },
@@ -1173,6 +1227,33 @@
    }
   ]
  },
+ "20261229-loiola-coritiba": {
+  "c": [
+   "CFC",
+   "FLU"
+  ],
+  "d": "2026-12-29",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "João Loiola"
+   }
+  ],
+  "o": 0,
+  "r": "O empréstimo iria até o fim de 2027, com opção de compra. O jogador tem 21 anos.",
+  "s": "negociando",
+  "t": "Coritiba está perto do zagueiro João Loiola, do Fluminense",
+  "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/fluminense-encaminha-saida-de-joia-de-xerem-para-o-coritiba,67af096d3033d9fc40b0571e91946dfepw4k4b13.html",
+  "v": [
+   {
+    "de": "FLU",
+    "n": "João Loiola",
+    "para": "CFC",
+    "z": "ZAG"
+   }
+  ]
+ },
  "20261229-lucas-rodrigues-bragantino": {
   "c": [
    "RBB",
@@ -1279,8 +1360,8 @@
   "c": [
    "INT"
   ],
-  "d": "2026-12-29",
-  "f": "Zona Mista",
+  "d": "2026-12-30",
+  "f": "1News",
   "j": [
    {
     "k": "Maccabi Haifa",
@@ -1288,10 +1369,18 @@
    }
   ],
   "o": 0,
-  "r": "Ele tem 29 anos e jogou no Maccabi Haifa, de Israel. O clube ainda não apresentou o jogador. Apuração de Venê Casagrande.",
-  "s": "especulado",
-  "t": "Zagueiro Pedrão teria assinado com o Inter por um ano",
-  "u": "https://zonamista.com.br/apos-novos-exames-pedrao-assina-contrato-com-o-inter-informa-jornalista/"
+  "r": "O zagueiro de 29 anos chega livre, por um ano. O clube ainda não o apresentou. Apuração de Venê Casagrande.",
+  "s": "assinar",
+  "t": "Pedrão passa nos exames e assina com o Inter, diz jornalista",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917394/esportes/inter-faz-exames-e-confirma-acerto-com-zagueiro-ex-palmeiras-30122026",
+  "v": [
+   {
+    "de": "Maccabi Haifa",
+    "n": "Pedrão",
+    "para": "INT",
+    "z": "ZAG"
+   }
+  ]
  },
  "20261229-tiquinho-botafogo": {
   "c": [
@@ -1417,6 +1506,60 @@
     "n": "Tiago Volpi",
     "para": "Arábia Saudita",
     "z": "GOL"
+   }
+  ]
+ },
+ "20261230-lucas-freitas-ludogorets": {
+  "c": [
+   "VAS",
+   "PAL"
+  ],
+  "d": "2026-12-30",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "VAS",
+    "n": "L. Freitas"
+   }
+  ],
+  "o": 0,
+  "r": "Ainda não há proposta oficial pelo zagueiro. O Palmeiras tem metade dos direitos e também precisaria concordar.",
+  "s": "interesse",
+  "t": "Ludogorets quer Lucas Freitas, mas Vasco resiste",
+  "u": "https://www.terra.com.br/esportes/vasco/vasco-segura-zagueiro-apos-interesse-europeu,364c36ae2a89967fb2765ab01770e1aeezek3q1k.html",
+  "v": [
+   {
+    "de": "VAS",
+    "id": 115141,
+    "n": "Lucas Freitas",
+    "para": "Ludogorets"
+   }
+  ]
+ },
+ "20261230-luiz-araujo-gremio": {
+  "c": [
+   "GRE",
+   "FLA"
+  ],
+  "d": "2026-12-30",
+  "f": "1News",
+  "j": [
+   {
+    "k": "FLA",
+    "n": "Luiz Araújo"
+   }
+  ],
+  "o": 0,
+  "r": "Não há proposta oficial entre os clubes, e o Flamengo não aceitou liberar o atacante, que quer ficar.",
+  "s": "interesse",
+  "t": "Grêmio ainda tenta Luiz Araújo, do Flamengo",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917392/esportes/gremio-nao-desiste-de-luiz-araujo-e-toma-atitude-nos-bastidores-30122026",
+  "v": [
+   {
+    "de": "FLA",
+    "id": 82627,
+    "n": "Luiz Araújo",
+    "para": "GRE"
    }
   ]
  }
