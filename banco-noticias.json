@@ -19,6 +19,34 @@
   "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
   "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
  },
+ "20261223-alex-bruno-vitoria": {
+  "c": [
+   "VIT"
+  ],
+  "d": "2026-12-23",
+  "f": "BNews",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Alex Bruno"
+   }
+  ],
+  "o": 0,
+  "r": "A ideia é renovar o empréstimo com o ASA até o fim de 2027 e comprar 25% dos direitos por cerca de R$ 1 milhão. Apuração de Leonardo Santiago.",
+  "s": "negociando",
+  "t": "Vitória está perto de manter o atacante Alex Bruno",
+  "u": "https://www.bnews.com.br/noticias/esporte/novo-camisa-9-vitoria-vai-investir-r-1-milhao-por-atacante-e-ja-mira-estreia-no-baiano.html",
+  "v": [
+   {
+    "de": "VIT",
+    "id": 107300,
+    "n": "Alex Bruno",
+    "para": "VIT",
+    "x": "R$ 1 milhão",
+    "z": "CA"
+   }
+  ]
+ },
  "20261223-allan-botafogo": {
   "c": [
    "BOT"
@@ -350,6 +378,33 @@
    }
   ]
  },
+ "20261228-marcelinho-braz-vitoria": {
+  "c": [
+   "VIT",
+   "RBB"
+  ],
+  "d": "2026-12-28",
+  "f": "BNews",
+  "j": [
+   {
+    "k": "RBB",
+    "n": "Marcelinho B"
+   }
+  ],
+  "o": 0,
+  "r": "O ponta de 22 anos deve rescindir com o Bragantino para assinar em definitivo. O clube ainda não anunciou. Apuração de Leonardo Santiago.",
+  "s": "assinar",
+  "t": "Vitória acerta com o atacante Marcelinho Braz",
+  "u": "https://www.bnews.com.br/noticias/esporte/vitoria-bate-o-martelo-e-encaminha-a-contratacao-em-definitivo-de-jovem-atacante-para-2027.html",
+  "v": [
+   {
+    "de": "RBB",
+    "n": "Marcelinho Braz",
+    "para": "VIT",
+    "z": "PD"
+   }
+  ]
+ },
  "20261228-montoro-botafogo": {
   "c": [
    "BOT"
@@ -372,6 +427,33 @@
     "de": "BOT",
     "n": "Montoro",
     "para": "Napoli ou River Plate"
+   }
+  ]
+ },
+ "20261228-rochet-inter-miami": {
+  "c": [
+   "INT"
+  ],
+  "d": "2026-12-28",
+  "f": "SpaceMoney",
+  "j": [
+   {
+    "k": "INT",
+    "n": "Rochet"
+   }
+  ],
+  "o": 0,
+  "r": "Ele deixa o Internacional no fim do contrato, sem custo, e o novo vínculo iria até junho de 2028. Falta o anúncio.",
+  "s": "assinar",
+  "t": "Goleiro Rochet acerta com o Inter Miami",
+  "u": "https://www.spacemoney.com.br/esportes/sergio-rochet-inter-miami",
+  "v": [
+   {
+    "de": "INT",
+    "id": 105949,
+    "n": "Rochet",
+    "para": "Inter Miami",
+    "z": "GOL"
    }
   ]
  },
@@ -655,6 +737,34 @@
    }
   ]
  },
+ "20261229-junior-santos-juventude": {
+  "c": [
+   "JUV",
+   "CAM"
+  ],
+  "d": "2026-12-29",
+  "f": "No Ataque",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Júnior Santos"
+   }
+  ],
+  "o": 0,
+  "r": "As bases estão acertadas e falta concluir a assinatura. Em 2026 ele jogou emprestado ao Botafogo. Apuração da Itatiaia e do No Ataque.",
+  "s": "assinar",
+  "t": "Atlético-MG acerta empréstimo de Júnior Santos ao Juventude",
+  "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/29/atletico-encaminha-emprestimo-de-junior-santos-a-clube-da-serie-a/",
+  "v": [
+   {
+    "de": "CAM",
+    "id": 101002,
+    "n": "Júnior Santos",
+    "para": "JUV",
+    "z": "PD"
+   }
+  ]
+ },
  "20261229-leo-vieira-bahia": {
   "c": [
    "BAH"
@@ -678,6 +788,36 @@
     "id": 71043,
     "n": "Léo Vieira",
     "para": "BAH"
+   }
+  ]
+ },
+ "20261229-lucas-rodrigues-bragantino": {
+  "c": [
+   "RBB",
+   "GOI",
+   "VAS"
+  ],
+  "d": "2026-12-29",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "GOI",
+    "n": "L. Rodrigues"
+   }
+  ],
+  "o": 0,
+  "r": "Em nota, o Goiás disse que faltaram garantias de pagamento do Vasco por Lucas Rodrigues. A oferta do Bragantino é de R$ 29 milhões.",
+  "s": "negociando",
+  "t": "Goiás desiste do Vasco e avalia oferta do Bragantino por volante",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/goias-emite-comunicado-encerra-negociacao-vasco-lucas-rodrigues-decisao-definitiva/",
+  "v": [
+   {
+    "de": "GOI",
+    "id": 50007021,
+    "n": "Lucas Rodrigues",
+    "para": "RBB",
+    "x": "R$ 29 milhões",
+    "z": "VO2"
    }
   ]
  },
@@ -766,6 +906,35 @@
     "de": "BOT",
     "n": "Tiquinho",
     "para": ""
+   }
+  ]
+ },
+ "20261229-tulio-eduardo-botafogo": {
+  "c": [
+   "BOT",
+   "CHA"
+  ],
+  "d": "2026-12-29",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "CHA",
+    "n": "Túlio Ed."
+   }
+  ],
+  "o": 0,
+  "r": "O clube deve pagar a multa, estimada em R$ 8 milhões. A Chapecoense aguarda o pagamento para liberar os exames. Apuração de Venê Casagrande e da Rádio Chapecó.",
+  "s": "assinar",
+  "t": "Botafogo acerta com Túlio Eduardo, atacante da Chapecoense",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/chapecoense-aguarda-pagamento-liberar-tulio-eduardo-botafogo/",
+  "v": [
+   {
+    "de": "CHA",
+    "id": 122121,
+    "n": "Túlio Eduardo",
+    "para": "BOT",
+    "x": "R$ 8 milhões",
+    "z": "CA"
    }
   ]
  },
