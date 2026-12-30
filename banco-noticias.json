@@ -92,6 +92,147 @@
    }
   ]
  },
+ "20261219-felipe-teresa-juventude": {
+  "c": [
+   "JUV",
+   "PAL"
+  ],
+  "d": "2026-12-19",
+  "f": "Portal do Palestra",
+  "j": [
+   {
+    "k": "PAL",
+    "n": "F. Teresa"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante de 20 anos iria sem custo, por dois anos. O Palmeiras ficaria com 50% dos direitos, e faltam os exames.",
+  "s": "assinar",
+  "t": "Palmeiras acerta a saída de Felipe Teresa para o Juventude",
+  "u": "https://portaldopalestra.com.br/felipe-teresa-juventude-palmeiras-saida-direitos-economicos-2027/",
+  "v": [
+   {
+    "de": "PAL",
+    "n": "Felipe Teresa",
+    "para": "JUV",
+    "z": "ATA"
+   }
+  ]
+ },
+ "20261220-zanocelo-mirassol": {
+  "c": [
+   "MIR",
+   "CEA",
+   "SAN"
+  ],
+  "d": "2026-12-20",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "CEA",
+    "n": "Zanocelo"
+   }
+  ],
+  "o": 0,
+  "r": "A venda ajudaria o Ceará a pagar o que deve ao Santos pelo volante. O Mirassol ofereceu duas temporadas de contrato.",
+  "s": "negociando",
+  "t": "Mirassol negocia com o Ceará a chegada de Zanocelo",
+  "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/mirassol-pode-resolver-divida-do-ceara-com-saida-de-zanocelo-entenda,2a31c6e10e58ba88b5d0267916ae2a6dwkgcr6nj.html",
+  "v": [
+   {
+    "de": "CEA",
+    "id": 50015018,
+    "n": "Vinicius Zanocelo",
+    "para": "MIR",
+    "z": "VO2"
+   }
+  ]
+ },
+ "20261221-bruno-gomes-bahia": {
+  "c": [
+   "BAH",
+   "INT"
+  ],
+  "d": "2026-12-21",
+  "f": "Bahia Notícias",
+  "j": [
+   {
+    "k": "INT",
+    "n": "Bruno Gomes"
+   }
+  ],
+  "o": 0,
+  "r": "Os clubes têm acordo de até US$ 6 milhões. Faltam os exames e a assinatura.",
+  "s": "assinar",
+  "t": "Bahia acerta com Bruno Gomes, do Internacional",
+  "u": "https://www.bahianoticias.com.br/esportes/bahia/34390-bahia-encaminha-contratacao-de-bruno-gomes-do-internacional-saiba-detalhes",
+  "v": [
+   {
+    "de": "INT",
+    "id": 106202,
+    "n": "Bruno Gomes",
+    "para": "BAH",
+    "x": "até US$ 6 milhões"
+   }
+  ]
+ },
+ "20261222-patrick-sao-paulo": {
+  "c": [
+   "SAO",
+   "NOV"
+  ],
+  "d": "2026-12-22",
+  "f": "NSC Total",
+  "j": [
+   {
+    "k": "NOV",
+    "n": "Patrick"
+   }
+  ],
+  "o": 0,
+  "r": "São cerca de € 1 milhão em duas parcelas. Falta o aval da Portuguesa, dona de 30% dos direitos.",
+  "s": "assinar",
+  "t": "São Paulo e Novorizontino acertam a venda do zagueiro Patrick",
+  "u": "https://www.nsctotal.com.br/esportes/reforco-milionario-do-sao-paulo-depende-de-tradicional-clube-da-serie-d-antes-do-atleta-assinar-contrato",
+  "v": [
+   {
+    "de": "NOV",
+    "id": 50000004,
+    "n": "Patrick",
+    "para": "SAO",
+    "x": "€ 1 milhão",
+    "z": "ZE"
+   }
+  ]
+ },
+ "20261222-spinelli-mirassol": {
+  "c": [
+   "MIR",
+   "VAS"
+  ],
+  "d": "2026-12-22",
+  "f": "Agenda do Poder",
+  "j": [
+   {
+    "k": "VAS",
+    "n": "Spinelli"
+   }
+  ],
+  "o": 0,
+  "r": "O Vasco aceitou a proposta, válida até o fim de 2027. Ainda falta o anúncio. Informações do ge e de O Dia.",
+  "s": "assinar",
+  "t": "Vasco encaminha empréstimo de Spinelli ao Mirassol",
+  "u": "https://agendadopoder.com.br/spinelli-vasco-emprestimo-mirassol/",
+  "v": [
+   {
+    "de": "VAS",
+    "id": 110144,
+    "n": "Spinelli",
+    "para": "MIR",
+    "z": "CA"
+   }
+  ]
+ },
  "20261223-alex-bruno-vitoria": {
   "c": [
    "VIT"
@@ -233,6 +374,34 @@
     "n": "Raylan",
     "para": "VIT",
     "z": "LD"
+   }
+  ]
+ },
+ "20261225-renan-peixoto-vila": {
+  "c": [
+   "VIL",
+   "CAP"
+  ],
+  "d": "2026-12-25",
+  "f": "NC News",
+  "j": [
+   {
+    "k": "CAP",
+    "n": "R. Peixoto"
+   }
+  ],
+  "o": 0,
+  "r": "O vínculo iria até o fim de 2027, com opção de compra. Faltam os trâmites finais.",
+  "s": "assinar",
+  "t": "Vila Nova encaminha empréstimo de Renan Peixoto, do Athletico",
+  "u": "https://ncnews.com.br/2026/12/25/vila-nova-hoje-11-reforcos-confirmados/",
+  "v": [
+   {
+    "de": "CAP",
+    "id": 105518,
+    "n": "Renan Peixoto",
+    "para": "VIL",
+    "z": "CA"
    }
   ]
  },
@@ -559,6 +728,34 @@
    }
   ]
  },
+ "20261228-patryck-sport": {
+  "c": [
+   "SPT",
+   "SAO"
+  ],
+  "d": "2026-12-28",
+  "f": "ABCdoABC",
+  "j": [
+   {
+    "k": "JUV",
+    "n": "Patryck"
+   }
+  ],
+  "o": 0,
+  "r": "A saída é sem custo, e o São Paulo mantém 30% dos direitos. O contrato com o Sport iria até o fim de 2028.",
+  "s": "assinar",
+  "t": "São Paulo libera o lateral Patryck para o Sport",
+  "u": "https://abcdoabc.com.br/sao-paulo-libera-lateral-mas-mantem-30/",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 50001024,
+    "n": "Patryck Lanza",
+    "para": "SPT",
+    "z": "LE"
+   }
+  ]
+ },
  "20261228-rochet-inter-miami": {
   "c": [
    "INT"
@@ -783,6 +980,35 @@
    }
   ]
  },
+ "20261229-crystopher-vitoria": {
+  "c": [
+   "VIT",
+   "BOT",
+   "CRB"
+  ],
+  "d": "2026-12-29",
+  "f": "Arena Rubro-Negra",
+  "j": [
+   {
+    "k": "CRB",
+    "n": "Crystopher"
+   }
+  ],
+  "o": 0,
+  "r": "O Boavista, dono dos direitos, pede ao menos R$ 3 milhões. Não há notícia de proposta oficial. O Botafogo também quer o jogador.",
+  "s": "interesse",
+  "t": "Vitória consulta situação de Crystopher, meia do CRB",
+  "u": "https://arenarubronegra.com/vitoria-disputa-contratacao-de-destaque-da-serie-b/",
+  "v": [
+   {
+    "de": "CRB",
+    "id": 9000017,
+    "n": "Crystopher",
+    "para": "VIT",
+    "x": "R$ 3 milhões"
+   }
+  ]
+ },
  "20261229-danilo-palmeiras": {
   "c": [
    "PAL",
@@ -807,6 +1033,33 @@
     "id": 107231,
     "n": "Danilo",
     "para": "PAL"
+   }
+  ]
+ },
+ "20261229-enzo-diaz-racing": {
+  "c": [
+   "SAO"
+  ],
+  "d": "2026-12-29",
+  "f": "SPFC.net",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "Enzo Díaz"
+   }
+  ],
+  "o": 0,
+  "r": "Ele abriu mão de valores a receber para rescindir. O contrato na Argentina seria de dois anos.",
+  "s": "assinar",
+  "t": "Enzo Díaz deixa o São Paulo e acerta com o Racing",
+  "u": "https://spfc.net/news/287831/racing-anuncia-enzo-diaz-lateral-deixa-o-sao-paulo-e-assina-por-duas-temporadas",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 104758,
+    "n": "Enzo Díaz",
+    "para": "Racing",
+    "z": "LE"
    }
   ]
  },
