@@ -19,6 +19,33 @@
   "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
   "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
  },
+ "20261217-ramon-propostas": {
+  "c": [
+   "VIT"
+  ],
+  "d": "2026-12-17",
+  "f": "BNews",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Ramon"
+   }
+  ],
+  "o": 0,
+  "r": "O presidente Fábio Mota teria citado as ofertas em reunião, sem revelar clubes nem valores. Apuração de Anderson Matos.",
+  "s": "especulado",
+  "t": "Lateral Ramon teria quatro propostas para deixar o Vitória",
+  "u": "https://www.bnews.com.br/noticias/esporte/fabio-mota-revela-que-titular-do-vitoria-recebeu-quatro-boas-propostas-e-pode-deixar-o-clube-para-2027.html",
+  "v": [
+   {
+    "de": "VIT",
+    "id": 101597,
+    "n": "Ramon",
+    "para": "",
+    "z": "LE"
+   }
+  ]
+ },
  "20261218-ferroviaria-quatro": {
   "c": [
    "FER",
@@ -181,6 +208,34 @@
   "t": "Igor Cariús é mais um reforço do Goiás",
   "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/ex-atletico-e-vila-igor-carius-se-junta-a-fabio-alemao-e-jean-lucas-como-reforcos-no-goias/"
  },
+ "20261224-raylan-vitoria": {
+  "c": [
+   "VIT",
+   "CUI"
+  ],
+  "d": "2026-12-24",
+  "f": "A Tarde",
+  "j": [
+   {
+    "k": "CUI",
+    "n": "Raylan"
+   }
+  ],
+  "o": 0,
+  "r": "Ele chega do Cuiabá para jogar o Baianão. A imprensa dá o negócio como certo, mas falta o anúncio.",
+  "s": "assinar",
+  "t": "Lateral Raylan acerta a volta ao Vitória",
+  "u": "https://atarde.com.br/esportes/ecvitoria/vitoria-acerta-retorno-de-lateral-e-encaminha-atacante-para-o-baianao-1413756",
+  "v": [
+   {
+    "de": "CUI",
+    "id": 50013019,
+    "n": "Raylan",
+    "para": "VIT",
+    "z": "LD"
+   }
+  ]
+ },
  "20261227-atletico-go-tres": {
   "c": [
    "ACG",
@@ -215,6 +270,34 @@
     "n": "Elias",
     "para": "ACG",
     "z": "LD"
+   }
+  ]
+ },
+ "20261227-lavega-botafogo": {
+  "c": [
+   "BOT",
+   "FLU",
+   "CFC"
+  ],
+  "d": "2026-12-27",
+  "f": "UmDois Esportes",
+  "j": [
+   {
+    "k": "CFC",
+    "n": "Lavega"
+   }
+  ],
+  "o": 0,
+  "r": "A ideia é descontar parte do que o Fluminense deve por Savarino, mas não há acordo. O Coritiba não exerceu a compra do uruguaio.",
+  "s": "interesse",
+  "t": "Botafogo quer Lavega para abater dívida do Fluminense",
+  "u": "https://www.umdoisesportes.com.br/coritiba/lavega-alvo-clube-serie-b-coritiba-compra/",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 117930,
+    "n": "Lavega",
+    "para": "BOT"
    }
   ]
  },
