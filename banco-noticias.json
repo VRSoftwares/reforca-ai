@@ -1150,8 +1150,8 @@
   "c": [
    "COR"
   ],
-  "d": "2026-12-29",
-  "f": "Brasileirao.com.br",
+  "d": "2026-12-30",
+  "f": "VAVEL",
   "j": [
    {
     "k": "COR",
@@ -1159,17 +1159,17 @@
    }
   ],
   "o": 0,
-  "r": "A conversa com o clube turco passou de empréstimo para venda definitiva, ainda sem acordo. O Novorizontino também ofereceu um empréstimo. Apuração do UOL.",
+  "r": "Seria um empréstimo com compra obrigatória. O Corinthians tem 80% dos direitos do atacante. Apuração do Meu Timão.",
   "s": "negociando",
-  "t": "Corinthians negocia a venda de Gui Negão ao Erzurumspor",
-  "u": "https://www.brasileirao.com.br/corinthians-gui-negao-negociacao-erzurumspor",
+  "t": "Erzurumspor prepara nova oferta por Gui Negão, do Corinthians",
+  "u": "https://vavel.com/br/futebol/2026/12/30/corinthians/1285581-andre-luiz-embarca-para-a-italia-e-corinthians-tem-mais-duas-baixas-a-vista.html",
   "v": [
    {
     "de": "COR",
     "id": 133543,
     "n": "Gui Negão",
     "para": "Erzurumspor",
-    "x": "US$ 4 milhões"
+    "x": "€ 3,5 milhões"
    }
   ]
  },
@@ -1505,6 +1505,82 @@
     "id": 72018,
     "n": "Tiago Volpi",
     "para": "Arábia Saudita",
+    "z": "GOL"
+   }
+  ]
+ },
+ "20261230-cabral-martins-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-30",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "A. Cabral"
+   },
+   {
+    "k": "BOT",
+    "n": "M. Martins"
+   }
+  ],
+  "o": 0,
+  "r": "Sem proposta de compra, os dois poderiam sair por empréstimo. Informação do canal do Anderson Motta.",
+  "s": "especulado",
+  "t": "Botafogo aceitaria negociar Arthur Cabral e Matheus Martins",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/canal-botafogo-aceita-abrir-negociacao-montoro-danilo-ziyech-arthur-cabral-matheus-martins-pode-emprestar-alguns/"
+ },
+ "20261230-fabricio-bruno-vasco": {
+  "c": [
+   "VAS",
+   "CRU"
+  ],
+  "d": "2026-12-30",
+  "f": "1News",
+  "j": [
+   {
+    "k": "CRU",
+    "n": "F. Bruno"
+   }
+  ],
+  "o": 0,
+  "r": "O Vasco sugeriu incluir Paulo Henrique no negócio, e o Cruzeiro recusou. Não há acordo pelo zagueiro.",
+  "s": "interesse",
+  "t": "Cruzeiro não facilita saída de Fabrício Bruno para o Vasco",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917410/esportes/ok-ou-nao-vasco-tenta-zagueiro-do-cruzeiro-e-recebe-resposta-definitiva-30122026",
+  "v": [
+   {
+    "de": "CRU",
+    "id": 90768,
+    "n": "Fabrício Bruno",
+    "para": "VAS"
+   }
+  ]
+ },
+ "20261230-inter-limeira-luiz-fabiano": {
+  "c": [
+   "ILI"
+  ],
+  "d": "2026-12-30",
+  "f": "CBN Campinas",
+  "j": [
+   {
+    "k": "ILI",
+    "n": "Luiz Fabiano"
+   }
+  ],
+  "o": 1,
+  "r": "Ele tem 21 anos e passou pela base do Athletico. O clube também oficializou Danilo Barcelos e a renovação de Getúlio.",
+  "s": "fechado",
+  "t": "Inter de Limeira anuncia o goleiro Luiz Fabiano",
+  "u": "https://cbncampinas.com.br/2026/12/inter-de-limeira-conclui-assinatura-dos-documentos-da-saf-e-anuncia-primeiros-reforcos-para-2027/",
+  "v": [
+   {
+    "de": "Barra",
+    "id": 61000019,
+    "n": "Luiz Fabiano",
+    "para": "ILI",
     "z": "GOL"
    }
   ]
