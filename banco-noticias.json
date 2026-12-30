@@ -19,6 +19,52 @@
   "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
   "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
  },
+ "20261218-ferroviaria-quatro": {
+  "c": [
+   "FER",
+   "STA",
+   "SBE"
+  ],
+  "d": "2026-12-18",
+  "f": "Jornal Opinião",
+  "j": [
+   {
+    "k": "STA",
+    "n": "T. Coelho"
+   },
+   {
+    "k": "SBE",
+    "n": "Pedro Vitor"
+   }
+  ],
+  "o": 1,
+  "r": "O goleiro veio do Santa Cruz. Também foram anunciados Pedro Vitor, Bernardo e o zagueiro Igor Morais.",
+  "s": "fechado",
+  "t": "Ferroviária oficializa Thiago Coelho e outros três reforços",
+  "u": "https://jornalopiniao.net/ferroviaria-anuncia-contratacao-do-goleiro-thiago-coelho-ex-santa-cruz-para-2027",
+  "v": [
+   {
+    "de": "STA",
+    "id": 50502001,
+    "n": "Thiago Coelho",
+    "para": "FER",
+    "z": "GOL"
+   },
+   {
+    "de": "SBE",
+    "id": 50010011,
+    "n": "Pedro Vitor",
+    "para": "FER",
+    "z": "ATA"
+   },
+   {
+    "de": "Brusque",
+    "n": "Bernardo",
+    "para": "FER",
+    "z": "VOL"
+   }
+  ]
+ },
  "20261223-alex-bruno-vitoria": {
   "c": [
    "VIT"
@@ -865,6 +911,33 @@
   "s": "especulado",
   "t": "Matheus Gonçalves prefere o Vasco para voltar ao Brasil",
   "u": "https://www.brasileirao.com.br/matheus-goncalves-vasco-emprestimo"
+ },
+ "20261229-palacios-atletico-mg": {
+  "c": [
+   "CAM"
+  ],
+  "d": "2026-12-29",
+  "f": "Planeta Boca Juniors",
+  "j": [
+   {
+    "k": "Estudiantes",
+    "n": "T. Palacios"
+   }
+  ],
+  "o": 0,
+  "r": "O Boca Juniors já ofereceu US$ 4 milhões, e o clube argentino quer mais. Não há proposta formal do Atlético-MG. Apuração da TyC Sports.",
+  "s": "interesse",
+  "t": "Atlético-MG entra na disputa por Tiago Palacios, do Estudiantes",
+  "u": "https://planetabj.com/noticias/atento-boca-atletico-mineiro-se-mete-en-la-pelea-por-tiago-palacios-a56B96o2UKk8/",
+  "v": [
+   {
+    "de": "Estudiantes",
+    "id": 30094182,
+    "n": "Tiago Palacios",
+    "para": "CAM",
+    "z": "PD"
+   }
+  ]
  },
  "20261229-pedrao-inter": {
   "c": [

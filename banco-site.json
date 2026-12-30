@@ -1,5 +1,5 @@
 {
- "em": "2026-12-30T07:30:00Z",
+ "em": "2026-12-30T09:28:00Z",
  "les": [
   {
    "fora": 1,
@@ -121,6 +121,43 @@
    "o": "FOR",
    "para": "ILI",
    "u": "https://www.gazetadelimeira.com.br/noticia/esportes/2026/12/inter-de-limeira-contrata-zagueiro-do-fortaleza/x3nx?preview=",
+   "z": "ZD"
+  },
+  {
+   "d": "2026-12-18",
+   "f": "Jornal Opinião",
+   "id": 50502001,
+   "kc": "d",
+   "ks": "d",
+   "para": "FER",
+   "u": "https://jornalopiniao.net/ferroviaria-anuncia-contratacao-do-goleiro-thiago-coelho-ex-santa-cruz-para-2027"
+  },
+  {
+   "d": "2026-12-03",
+   "f": "Ferroviária SAF",
+   "id": 50010011,
+   "kc": "d",
+   "ks": "d",
+   "para": "FER",
+   "u": "https://ferroviariasaf.com/2026/12/03/ferroviaria-acerta-a-contratacao-do-atacante-pedro-vitor-para-a-temporada-2027/"
+  },
+  {
+   "d": "2026-12-11",
+   "f": "Portal Morada",
+   "i": 24,
+   "kc": "d",
+   "n": "Bernardo",
+   "o": "Brusque",
+   "para": "FER",
+   "u": "https://portalmorada.com.br/ferroviaria-apresenta-quarto-reforco-para-a-temporada-2027",
+   "z": "VOL"
+  },
+  {
+   "d": "2026-12-11",
+   "f": "Portal Morada",
+   "n": "Igor Morais",
+   "para": "FER",
+   "u": "https://portalmorada.com.br/ferroviaria-apresenta-quarto-reforco-para-a-temporada-2027",
    "z": "ZD"
   }
  ]
