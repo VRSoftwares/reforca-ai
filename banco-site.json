@@ -1,5 +1,5 @@
 {
- "em": "2026-12-30T03:30:00Z",
+ "em": "2026-12-30T05:32:00Z",
  "les": [
   {
    "fora": 1,
@@ -112,6 +112,16 @@
    "ks": "f",
    "para": "NAU",
    "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732584-nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.html"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "Gazeta de Limeira",
+   "i": 20,
+   "n": "Cristovam",
+   "o": "FOR",
+   "para": "ILI",
+   "u": "https://www.gazetadelimeira.com.br/noticia/esportes/2026/12/inter-de-limeira-contrata-zagueiro-do-fortaleza/x3nx?preview=",
+   "z": "ZD"
   }
  ]
 }

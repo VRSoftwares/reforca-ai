@@ -470,6 +470,34 @@
    }
   ]
  },
+ "20261229-benedetti-palmeiras": {
+  "c": [
+   "PAL"
+  ],
+  "d": "2026-12-29",
+  "f": "Bolavip",
+  "j": [
+   {
+    "k": "PAL",
+    "n": "Benedetti"
+   }
+  ],
+  "o": 0,
+  "r": "A proposta somava 6,5 milhões de euros com bônus. O empresário do jogador confirmou a recusa. Apuração da ESPN.",
+  "s": "interesse",
+  "t": "Palmeiras recusa oferta da Udinese pelo zagueiro Benedetti",
+  "u": "https://br.bolavip.com/palmeiras/palmeiras-recusa-udinese-benedetti",
+  "v": [
+   {
+    "de": "PAL",
+    "id": 133679,
+    "n": "Benedetti",
+    "para": "Udinese",
+    "x": "€ 6,5 milhões",
+    "z": "ZE"
+   }
+  ]
+ },
  "20261229-crb-tres": {
   "c": [
    "CRB",
@@ -514,6 +542,33 @@
     "n": "Diego Gonçalves",
     "para": "CRB",
     "z": "PD"
+   }
+  ]
+ },
+ "20261229-cristovam-inter-limeira": {
+  "c": [
+   "ILI",
+   "FOR"
+  ],
+  "d": "2026-12-29",
+  "f": "Gazeta de Limeira",
+  "j": [
+   {
+    "k": "FOR",
+    "n": "Cristovam"
+   }
+  ],
+  "o": 1,
+  "r": "Ele tem 20 anos e é o 16º reforço do time para 2027. O tipo de contrato não foi informado.",
+  "s": "fechado",
+  "t": "Inter de Limeira confirma o zagueiro Cristovam, do Fortaleza",
+  "u": "https://www.gazetadelimeira.com.br/noticia/esportes/2026/12/inter-de-limeira-contrata-zagueiro-do-fortaleza/x3nx?preview=",
+  "v": [
+   {
+    "de": "FOR",
+    "n": "Cristovam",
+    "para": "ILI",
+    "z": "ZAG"
    }
   ]
  },
@@ -573,6 +628,33 @@
    }
   ]
  },
+ "20261229-gui-negao-corinthians": {
+  "c": [
+   "COR"
+  ],
+  "d": "2026-12-29",
+  "f": "Brasileirao.com.br",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Gui Negão"
+   }
+  ],
+  "o": 0,
+  "r": "A conversa com o clube turco passou de empréstimo para venda definitiva, ainda sem acordo. O Novorizontino também ofereceu um empréstimo. Apuração do UOL.",
+  "s": "negociando",
+  "t": "Corinthians negocia a venda de Gui Negão ao Erzurumspor",
+  "u": "https://www.brasileirao.com.br/corinthians-gui-negao-negociacao-erzurumspor",
+  "v": [
+   {
+    "de": "COR",
+    "id": 133543,
+    "n": "Gui Negão",
+    "para": "Erzurumspor",
+    "x": "US$ 4 milhões"
+   }
+  ]
+ },
  "20261229-leo-vieira-bahia": {
   "c": [
    "BAH"
@@ -596,6 +678,33 @@
     "id": 71043,
     "n": "Léo Vieira",
     "para": "BAH"
+   }
+  ]
+ },
+ "20261229-luiz-felipe-goias": {
+  "c": [
+   "GOI"
+  ],
+  "d": "2026-12-29",
+  "f": "Gazeta Esportiva",
+  "j": [
+   {
+    "k": "GOI",
+    "n": "Luiz Felipe"
+   }
+  ],
+  "o": 1,
+  "r": "O clube confirmou a permanência dele para a terceira temporada seguida.",
+  "s": "renovacao",
+  "t": "Goiás renova com o zagueiro Luiz Felipe até o fim de 2027",
+  "u": "https://www.gazetaesportiva.com/times/goias/goias-confirma-renovacao-contratual-com-zagueiro-luiz-felipe/",
+  "v": [
+   {
+    "de": "GOI",
+    "id": 50007003,
+    "n": "Luiz Felipe",
+    "para": "GOI",
+    "z": "ZAG"
    }
   ]
  },
