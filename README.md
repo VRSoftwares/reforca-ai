@@ -1,7 +1,7 @@
 # Reforça Aí
 
 Site de mercado da bola e montagem de elenco dos 40 clubes das Séries A e B.
-Endereço: https://vitorramos07.github.io/reforca-ai/
+Endereço: https://vrsoftwares.github.io/reforca-ai/
 
 O site é só o `index.html` e os arquivos de dados ao lado dele. Não precisa instalar nem compilar nada.
 **Tudo neste repositório é público, inclusive as versões antigas.** Não coloque aqui senhas, dados pessoais nem fotos sem licença.
