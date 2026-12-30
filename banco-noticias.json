@@ -1651,6 +1651,121 @@
   "t": "Botafogo aceitaria negociar Arthur Cabral e Matheus Martins",
   "u": "https://www.fogaonet.com/noticias-do-botafogo/canal-botafogo-aceita-abrir-negociacao-montoro-danilo-ziyech-arthur-cabral-matheus-martins-pode-emprestar-alguns/"
  },
+ "20261230-chico-da-costa-bolivar": {
+  "c": [
+   "CRU"
+  ],
+  "d": "2026-12-30",
+  "f": "Diário do Grande ABC",
+  "j": [
+   {
+    "k": "CRU",
+    "n": "Chico Costa"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante voltou de empréstimo do Fortaleza e está fora dos planos. Ele já jogou no clube boliviano.",
+  "s": "interesse",
+  "t": "Bolívar tem interesse em Chico da Costa, do Cruzeiro",
+  "u": "https://dgabc.com.br/Noticia/4377056/cruzeiro-prepara-saidas-e-tenta-negociar-quatro-jogadores",
+  "v": [
+   {
+    "de": "CRU",
+    "id": 50003034,
+    "n": "Chico da Costa",
+    "para": "Bolívar"
+   }
+  ]
+ },
+ "20261230-crb-nove": {
+  "c": [
+   "CRB"
+  ],
+  "d": "2026-12-30",
+  "f": "Jornal Opinião",
+  "j": [
+   {
+    "k": "CRB",
+    "n": "Raí Lopes"
+   },
+   {
+    "k": "CRB",
+    "n": "Léo Maia"
+   }
+  ],
+  "o": 1,
+  "r": "Entre eles estão os laterais Léo Maia e Raí Lopes e os atacantes Carlos Hernández e Caio Matheus. Biel Fonseca, ex-Sport, pode ser o próximo.",
+  "s": "fechado",
+  "t": "CRB já anunciou nove reforços para 2027",
+  "u": "https://jornalopiniao.net/crb-contrata-quase-um-time-para-2027-confira-a-lista-de-reforcos",
+  "v": [
+   {
+    "de": "SPT",
+    "id": 50008028,
+    "n": "Raí Lopes",
+    "para": "CRB"
+   },
+   {
+    "de": "Figueirense",
+    "n": "Léo Maia",
+    "para": "CRB",
+    "z": "LD"
+   },
+   {
+    "de": "Veraguas United",
+    "n": "Carlos Hernández",
+    "para": "CRB",
+    "z": "ATA"
+   },
+   {
+    "de": "Real Murcia",
+    "n": "Caio Matheus",
+    "para": "CRB",
+    "z": "ATA"
+   }
+  ]
+ },
+ "20261230-criciuma-tres": {
+  "c": [
+   "CRI",
+   "VIT"
+  ],
+  "d": "2026-12-30",
+  "f": "4oito",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Ronald"
+   }
+  ],
+  "o": 0,
+  "r": "Ronald viria de novo por empréstimo do Vitória, que abateria parte de uma dívida. Pontelo e Ferrari fizeram exames.",
+  "s": "assinar",
+  "t": "Criciúma encaminha Ronald, Rafael Pontelo e Vinícius Ferrari",
+  "u": "https://www.4oito.com.br/blog/enio-biz/post/criciuma-chega-a-oito-reforcos-e-completa-duas-semanas-de-pre-temporada-17120",
+  "v": [
+   {
+    "de": "VIT",
+    "id": 50004032,
+    "n": "Ronald",
+    "para": "CRI",
+    "z": "VO2"
+   },
+   {
+    "de": "Radnik Surdulica",
+    "n": "Rafael Pontelo",
+    "para": "CRI",
+    "z": "ZAG"
+   },
+   {
+    "de": "Ponte Preta",
+    "id": 50019023,
+    "n": "Vinicius Ferrari",
+    "para": "CRI",
+    "z": "GOL"
+   }
+  ]
+ },
  "20261230-fabricio-bruno-vasco": {
   "c": [
    "VAS",
@@ -1812,6 +1927,33 @@
     "n": "Mateo Peralta",
     "para": "BOT",
     "z": "MC"
+   }
+  ]
+ },
+ "20261230-wanderson-cruzeiro": {
+  "c": [
+   "CRU",
+   "VIT"
+  ],
+  "d": "2026-12-30",
+  "f": "Diário do Grande ABC",
+  "j": [
+   {
+    "k": "CRU",
+    "n": "Wanderson"
+   }
+  ],
+  "o": 0,
+  "r": "O Vitória ofereceu um empréstimo pelo atacante, mas os termos não satisfizeram o Cruzeiro. Quatro clubes da Série A consultaram.",
+  "s": "interesse",
+  "t": "Cruzeiro libera Wanderson, e proposta do Vitória não agrada",
+  "u": "https://dgabc.com.br/Noticia/4377056/cruzeiro-prepara-saidas-e-tenta-negociar-quatro-jogadores",
+  "v": [
+   {
+    "de": "CRU",
+    "id": 93478,
+    "n": "Wanderson",
+    "para": "VIT"
    }
   ]
  }
