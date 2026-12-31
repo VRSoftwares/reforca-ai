@@ -726,6 +726,44 @@
    }
   ]
  },
+ "20261227-mandaca-jaja-gremio": {
+  "c": [
+   "GRE",
+   "JUV",
+   "REM"
+  ],
+  "d": "2026-12-27",
+  "f": "O Povo",
+  "j": [
+   {
+    "k": "JUV",
+    "n": "Mandaca"
+   },
+   {
+    "k": "REM",
+    "n": "Jajá"
+   }
+  ],
+  "o": 0,
+  "r": "Os dois estão adiantados para 2027 e aguardam oficialização.",
+  "s": "assinar",
+  "t": "Grêmio encaminha Mandaca e Jajá",
+  "u": "https://www.opovo.com.br/esportes/futebol/2026/12/27/mercado-da-bola-veja-as-contratacoes-dos-clubes-da-serie-a-2027.html",
+  "v": [
+   {
+    "de": "JUV",
+    "id": 50001028,
+    "n": "Mandaca",
+    "para": "GRE"
+   },
+   {
+    "de": "REM",
+    "id": 105048,
+    "n": "Jajá",
+    "para": "GRE"
+   }
+  ]
+ },
  "20261227-nuno-moreira-vasco": {
   "c": [
    "VAS"
@@ -1482,6 +1520,33 @@
    }
   ]
  },
+ "20261229-ganso-santos": {
+  "c": [
+   "SAN",
+   "FLU"
+  ],
+  "d": "2026-12-29",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "Ganso"
+   }
+  ],
+  "o": 0,
+  "r": "Neymar quer o retorno do meia, mas a conversa está no começo. O clube prioriza outras renovações. Apuração da RTI Esporte.",
+  "s": "interesse",
+  "t": "Santos avalia a volta de Ganso, livre do Fluminense",
+  "u": "https://www.terra.com.br/esportes/santos/saiba-o-que-ainda-afasta-paulo-henrique-ganso-do-acerto-com-o-santos,04d690439229bfbc8041d3d9f0d8c565oo1em4os.html",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 62977,
+    "n": "Ganso",
+    "para": "SAN"
+   }
+  ]
+ },
  "20261229-gui-negao-corinthians": {
   "c": [
    "COR"
@@ -2163,6 +2228,37 @@
   "s": "fechado",
   "t": "Remo anuncia a volta do atacante Marcinho",
   "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/"
+ },
+ "20261230-melk-gremio": {
+  "c": [
+   "GRE",
+   "CEA"
+  ],
+  "d": "2026-12-30",
+  "f": "A Tarde",
+  "j": [
+   {
+    "k": "GRE",
+    "n": "Melk"
+   }
+  ],
+  "o": 1,
+  "r": "Contrato até o fim de 2030. O Ceará receberia cerca de R$ 6 milhões e 15% de uma venda futura, segundo o ge.",
+  "s": "fechado",
+  "t": "Grêmio oficializa o meia Melk, destaque do Ceará",
+  "troca": [
+   "Grêmio encaminha Mandaca, Melk e Jajá"
+  ],
+  "u": "https://atarde.com.br/esportes/destaque-da-serie-b-e-anunciado-como-reforco-de-gigante-da-serie-a-1414482",
+  "v": [
+   {
+    "de": "CEA",
+    "id": 9000016,
+    "n": "Melk",
+    "para": "GRE",
+    "x": "R$ 6 milhões"
+   }
+  ]
  },
  "20261230-peralta-botafogo": {
   "c": [

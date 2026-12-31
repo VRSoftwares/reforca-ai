@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T03:31:00Z",
+ "em": "2026-12-31T05:28:00Z",
  "les": [
   {
    "fora": 1,
@@ -250,6 +250,18 @@
    "para": "BOT",
    "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-tulio-eduardo-ex-chapecoense-como-reforco-para-2027.html",
    "x": "R$ 8 milhões"
+  },
+  {
+   "d": "2026-12-30",
+   "e": 967742,
+   "f": "A Tarde",
+   "id": 9000016,
+   "kc": "k",
+   "ks": "v",
+   "o": "CEA",
+   "para": "GRE",
+   "u": "https://atarde.com.br/esportes/destaque-da-serie-b-e-anunciado-como-reforco-de-gigante-da-serie-a-1414482",
+   "x": "R$ 6 milhões"
   }
  ]
 }
