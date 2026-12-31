@@ -9,6 +9,7 @@ O site é só o `index.html` e os arquivos de dados ao lado dele. Não precisa i
 ## Editar
 - Telas, textos e cores: `index.html`.
 - Notícias novas: `banco-noticias.json`. Chegadas, saídas, contundidos e a hora da atualização: `banco-site.json`.
+- Estatísticas por temporada: `temporadas-00.json` a `temporadas-39.json` (o arquivo é o código do jogador dividido por 40, o resto). São gerados por programa; não edite à mão.
 - Base de jogadores, clubes, elencos e notícias antigas: os demais `.json`. O time montado e a lista de cada pessoa ficam só no navegador dela.
 
 Pelo site do GitHub: abra o arquivo, clique no lápis, mude e clique em **Commit changes**.
