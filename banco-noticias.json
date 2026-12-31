@@ -2157,6 +2157,32 @@
    }
   ]
  },
+ "20261230-kleiton-pego-nautico": {
+  "c": [
+   "NAU"
+  ],
+  "d": "2026-12-30",
+  "f": "Diario de Pernambuco",
+  "j": [
+   {
+    "k": "NAU",
+    "n": "Kleiton Pego"
+   }
+  ],
+  "o": 1,
+  "r": "O ponta de 27 anos chega emprestado pelo Tombense até dezembro de 2027.",
+  "s": "emprestado",
+  "t": "Náutico anuncia o atacante Kleiton Pego, ex-Paysandu",
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732780-nautico-anuncia-contratacao-do-atacante-kleiton-pego-ex-paysandu.html",
+  "v": [
+   {
+    "de": "Paysandu",
+    "n": "Kleiton Pego",
+    "para": "NAU",
+    "z": "PD"
+   }
+  ]
+ },
  "20261230-lucas-freitas-ludogorets": {
   "c": [
    "VAS",
@@ -2310,6 +2336,33 @@
     "id": 93478,
     "n": "Wanderson",
     "para": "VIT"
+   }
+  ]
+ },
+ "20261230-yuri-alberto-sevilla": {
+  "c": [
+   "COR",
+   "FLA"
+  ],
+  "d": "2026-12-30",
+  "f": "É o Time do Povo",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Yuri Alberto"
+   }
+  ],
+  "o": 0,
+  "r": "Ele fica livre do Corinthians em 4 de janeiro, e não há proposta formal. O Flamengo acompanha. Apuração de Venê Casagrande.",
+  "s": "interesse",
+  "t": "Sevilla procura representantes de Yuri Alberto",
+  "u": "https://eotimedopovo.com.br/2026/12/sevilla-sonda-yuri-alberto-mas-imprensa-espanhola-ve-salario-como-entrave/",
+  "v": [
+   {
+    "de": "COR",
+    "id": 100652,
+    "n": "Yuri Alberto",
+    "para": "Sevilla"
    }
   ]
  }

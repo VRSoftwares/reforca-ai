@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T05:28:00Z",
+ "em": "2026-12-31T07:28:00Z",
  "les": [
   {
    "fora": 1,
@@ -262,6 +262,17 @@
    "para": "GRE",
    "u": "https://atarde.com.br/esportes/destaque-da-serie-b-e-anunciado-como-reforco-de-gigante-da-serie-a-1414482",
    "x": "R$ 6 milhões"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "Diario de Pernambuco",
+   "i": 27,
+   "kc": "i",
+   "n": "Kleiton Pego",
+   "o": "Paysandu",
+   "para": "NAU",
+   "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732780-nautico-anuncia-contratacao-do-atacante-kleiton-pego-ex-paysandu.html",
+   "z": "PD"
   }
  ]
 }
