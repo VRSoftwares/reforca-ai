@@ -41,7 +41,15 @@
   "r": "Ele tem 30 anos e assinou até 2028. Estava no Paysandu por empréstimo do Volta Redonda.",
   "s": "fechado",
   "t": "Remo contrata Ítalo Carvalho, ex-atacante do Paysandu",
-  "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783"
+  "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783",
+  "v": [
+   {
+    "de": "Volta Redonda",
+    "n": "Ítalo Carvalho",
+    "para": "REM",
+    "z": "ATA"
+   }
+  ]
  },
  "20261215-martinelli-palmeiras": {
   "c": [
@@ -88,7 +96,30 @@
   "r": "O lateral-direito tem 33 anos e o volante, de 21, chega por empréstimo. O atacante Guilherme Parede completa a lista.",
   "s": "fechado",
   "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
-  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/",
+  "v": [
+   {
+    "de": "",
+    "id": 50014029,
+    "n": "Reginaldo",
+    "para": "CHA",
+    "z": "LD"
+   },
+   {
+    "de": "VIL",
+    "id": 50002017,
+    "n": "Nathan Camargo",
+    "para": "CHA",
+    "z": "VOL"
+   },
+   {
+    "de": "América-MG",
+    "id": 61000008,
+    "n": "Guilherme Parede",
+    "para": "CHA",
+    "z": "ATA"
+   }
+  ]
  },
  "20261216-cuiaba-mancha": {
   "c": [
@@ -377,7 +408,17 @@
   "troca": [
    "Vitória tenta segurar Jamerson e Diego Tarzia"
   ],
-  "u": "https://folhadecuritiba.com.br/coritiba-venda-jamerson-vitoria"
+  "u": "https://folhadecuritiba.com.br/coritiba-venda-jamerson-vitoria",
+  "v": [
+   {
+    "de": "VIT",
+    "id": 116461,
+    "n": "Jamerson",
+    "para": "VIT",
+    "x": "R$ 2,5 milhões",
+    "z": "LE"
+   }
+  ]
  },
  "20261222-patrick-sao-paulo": {
   "c": [
@@ -603,7 +644,30 @@
   "r": "O lateral de 33 anos subiu com o Vila Nova e assina até dezembro de 2027. O zagueiro Fábio Alemão e o meia Jean Lucas já tinham sido anunciados.",
   "s": "fechado",
   "t": "Igor Cariús é mais um reforço do Goiás",
-  "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/ex-atletico-e-vila-igor-carius-se-junta-a-fabio-alemao-e-jean-lucas-como-reforcos-no-goias/"
+  "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/ex-atletico-e-vila-igor-carius-se-junta-a-fabio-alemao-e-jean-lucas-como-reforcos-no-goias/",
+  "v": [
+   {
+    "de": "VIL",
+    "id": 50002014,
+    "n": "Igor Cariús",
+    "para": "GOI",
+    "z": "LE"
+   },
+   {
+    "de": "",
+    "id": 30136580,
+    "n": "Fábio Alemão",
+    "para": "GOI",
+    "z": "ZAG"
+   },
+   {
+    "de": "",
+    "id": 61000004,
+    "n": "Jean Lucas",
+    "para": "GOI",
+    "z": "MC"
+   }
+  ]
  },
  "20261224-raylan-vitoria": {
   "c": [
@@ -712,6 +776,7 @@
     "de": "FLU",
     "id": 132553,
     "n": "Jemmes",
+    "ng": 1,
     "para": "SAO"
    }
   ]
@@ -795,7 +860,16 @@
   "r": "O acordo é de mais uma temporada. O clube ainda não anunciou.",
   "s": "assinar",
   "t": "Coutinho acerta renovação com o Santos até o fim de 2027",
-  "u": "https://br.bolavip.com/santos/santos-renovacao-coutinho-um-ano"
+  "u": "https://br.bolavip.com/santos/santos-renovacao-coutinho-um-ano",
+  "v": [
+   {
+    "de": "SAN",
+    "id": 68899,
+    "n": "Philippe Coutinho",
+    "para": "SAN",
+    "z": "MC"
+   }
+  ]
  },
  "20261227-higor-luiz-sao-paulo": {
   "c": [
@@ -964,7 +1038,86 @@
   "r": "O zagueiro de 34 anos estava no América-MG. Matheus Albino, Ricardo Graça, Sávio e Kauan Lindes também estão na lista.",
   "s": "fechado",
   "t": "Santa Cruz chega a onze reforços com Ricardo Silva",
-  "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732565-santa-cruz-ricardo-silva-e-o-11-reforco-do-tricolor-para-a-temporada-2027.html"
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732565-santa-cruz-ricardo-silva-e-o-11-reforco-do-tricolor-para-a-temporada-2027.html",
+  "v": [
+   {
+    "de": "América-MG",
+    "id": 30077861,
+    "n": "Ricardo Silva",
+    "para": "STA",
+    "z": "ZAG"
+   },
+   {
+    "de": "",
+    "id": 30136417,
+    "n": "Matheus Albino",
+    "para": "STA",
+    "z": "GOL"
+   },
+   {
+    "de": "",
+    "id": 61000011,
+    "n": "Gabriel Mesquita",
+    "para": "STA",
+    "z": "GOL"
+   },
+   {
+    "de": "",
+    "id": 61000012,
+    "n": "Igor Inocêncio",
+    "para": "STA",
+    "z": "LD"
+   },
+   {
+    "de": "",
+    "id": 61000013,
+    "n": "Ricardo Graça",
+    "para": "STA",
+    "z": "ZAG"
+   },
+   {
+    "de": "",
+    "id": 30069641,
+    "n": "Sávio",
+    "para": "STA",
+    "z": "LE"
+   },
+   {
+    "de": "",
+    "id": 61000014,
+    "n": "Guilherme Sityá",
+    "para": "STA",
+    "z": "LE"
+   },
+   {
+    "de": "",
+    "id": 61000015,
+    "n": "Fernandinho",
+    "para": "STA",
+    "z": "VOL"
+   },
+   {
+    "de": "",
+    "id": 50012024,
+    "n": "Kauan Lindes",
+    "para": "STA",
+    "z": "MC"
+   },
+   {
+    "de": "",
+    "id": 61000016,
+    "n": "André Bava",
+    "para": "STA",
+    "z": "ATA"
+   },
+   {
+    "de": "",
+    "id": 61000017,
+    "n": "Renan Henrique",
+    "para": "STA",
+    "z": "ATA"
+   }
+  ]
  },
  "20261228-ademir-botafogo": {
   "c": [
@@ -1122,7 +1275,16 @@
   "r": "Ele assina até o fim de 2028. O Bahia libera sem custo agora e pode receber depois, se metas forem cumpridas.",
   "s": "fechado",
   "t": "São Paulo confirma o zagueiro Kanu, do Bahia",
-  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/28/kanu-e-jogador-do-sao-paulo-ate-o-final-de-2028"
+  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/28/kanu-e-jogador-do-sao-paulo-ate-o-final-de-2028",
+  "v": [
+   {
+    "de": "BAH",
+    "id": 98484,
+    "n": "Kanu",
+    "para": "SAO",
+    "z": "ZAG"
+   }
+  ]
  },
  "20261228-marcal-botafogo": {
   "c": [
@@ -1337,7 +1499,15 @@
   "r": "O clube conversa para manter o jogador em 2027. Ainda não há acordo.",
   "s": "negociando",
   "t": "Vitória tenta segurar o atacante Diego Tarzia",
-  "u": "https://www.bahianoticias.com.br/esportes/vitoria/31918-vai-e-vem-do-vitoria-veja-quem-chega-quem-sai-e-quem-negocia-com-o-leao-para-2027"
+  "u": "https://www.bahianoticias.com.br/esportes/vitoria/31918-vai-e-vem-do-vitoria-veja-quem-chega-quem-sai-e-quem-negocia-com-o-leao-para-2027",
+  "v": [
+   {
+    "de": "VIT",
+    "id": 143153,
+    "n": "Diego Tarzia",
+    "para": "VIT"
+   }
+  ]
  },
  "20261229-alex-telles-botafogo": {
   "c": [
@@ -1355,7 +1525,15 @@
   "r": "O clube quer manter o lateral na Série B com salário menor. O contrato dele vai até 2028. Apuração do ge, repercutida pelo FogãoNET.",
   "s": "negociando",
   "t": "Botafogo pede redução salarial a Alex Telles",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-negocia-alex-telles-reducao-salarial-antecipa-benedetti/"
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-negocia-alex-telles-reducao-salarial-antecipa-benedetti/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 72493,
+    "n": "Alex Telles",
+    "para": "BOT"
+   }
+  ]
  },
  "20261229-andre-napoli": {
   "c": [
@@ -1404,7 +1582,15 @@
   "r": "O atacante avisou nas redes sociais que não segue no São Paulo. O contrato com o Botafogo vai até 2029, e o próximo passo está indefinido.",
   "s": "especulado",
   "t": "Artur se despede do São Paulo e retorna ao Botafogo",
-  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/"
+  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 95799,
+    "n": "Artur",
+    "para": "BOT"
+   }
+  ]
  },
  "20261229-basso-vila-nova": {
   "c": [
@@ -1882,7 +2068,14 @@
   "r": "O Vasco quer empréstimo com compra obrigatória por metas, e o Al-Ahli prioriza vender. Há reunião marcada para 6 de janeiro. Apuração de Venê Casagrande e Pablo Ramadas.",
   "s": "especulado",
   "t": "Matheus Gonçalves prefere o Vasco para voltar ao Brasil",
-  "u": "https://www.brasileirao.com.br/matheus-goncalves-vasco-emprestimo"
+  "u": "https://www.brasileirao.com.br/matheus-goncalves-vasco-emprestimo",
+  "v": [
+   {
+    "de": "Al-Ahli",
+    "n": "Matheus Gonçalves",
+    "para": "VAS"
+   }
+  ]
  },
  "20261229-palacios-atletico-mg": {
   "c": [
@@ -2008,7 +2201,16 @@
   "r": "O empréstimo terminou e não houve acerto salarial para ele ficar. O contrato com o Flamengo vai até o fim de 2028.",
   "s": "fechado",
   "t": "Cruzeiro confirma saída de Viña, que volta ao Flamengo",
-  "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-confirma-saida-de-matias-vina-que-volta-ao-flamengo.html"
+  "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-confirma-saida-de-matias-vina-que-volta-ao-flamengo.html",
+  "v": [
+   {
+    "de": "CRU",
+    "id": 98974,
+    "n": "Viña",
+    "para": "FLA",
+    "z": "LE"
+   }
+  ]
  },
  "20261229-vinicius-novorizontino": {
   "c": [
@@ -2107,7 +2309,15 @@
   "r": "O meia de 19 anos, cria do Cruzeiro, vem emprestado pelo Metalist para o sub-20, com opção de compra de € 4 milhões.",
   "s": "assinar",
   "t": "Cauan Baptistella já treina no Palmeiras, sem anúncio",
-  "u": "https://www.otempo.com.br/sports/cruzeiro/2026/12/30/cria-do-cruzeiro-cauan-baptistella-ja-treina-com-o-elenco-do-palmeiras"
+  "u": "https://www.otempo.com.br/sports/cruzeiro/2026/12/30/cria-do-cruzeiro-cauan-baptistella-ja-treina-com-o-elenco-do-palmeiras",
+  "v": [
+   {
+    "de": "Metalist",
+    "n": "Cauan Baptistella",
+    "para": "PAL",
+    "z": "MC"
+   }
+  ]
  },
  "20261230-cabral-martins-botafogo": {
   "c": [
@@ -2126,10 +2336,42 @@
    }
   ],
   "o": 0,
-  "r": "Sem proposta de compra, os dois poderiam sair por empréstimo. Informação do canal do Anderson Motta.",
-  "s": "especulado",
-  "t": "Botafogo aceitaria negociar Arthur Cabral e Matheus Martins",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/canal-botafogo-aceita-abrir-negociacao-montoro-danilo-ziyech-arthur-cabral-matheus-martins-pode-emprestar-alguns/"
+  "r": "Montoro, Danilo, Arthur Cabral e Matheus Martins podem ser negociados. Ziyech, só se o comprador pagar o salário. Informação do canal do Anderson Motta.",
+  "s": "negociavel",
+  "t": "Botafogo aceita ouvir propostas por cinco jogadores",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/canal-botafogo-aceita-abrir-negociacao-montoro-danilo-ziyech-arthur-cabral-matheus-martins-pode-emprestar-alguns/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 92171,
+    "n": "Arthur Cabral",
+    "para": ""
+   },
+   {
+    "de": "BOT",
+    "id": 111831,
+    "n": "Matheus Martins",
+    "para": ""
+   },
+   {
+    "de": "BOT",
+    "id": 142890,
+    "n": "Montoro",
+    "para": ""
+   },
+   {
+    "de": "BOT",
+    "id": 107231,
+    "n": "Danilo",
+    "para": ""
+   },
+   {
+    "de": "BOT",
+    "id": 99520,
+    "n": "Ziyech",
+    "para": ""
+   }
+  ]
  },
  "20261230-carrascal-krasnodar": {
   "c": [
@@ -2288,7 +2530,16 @@
   "r": "Ele estava emprestado pelo Nottingham Forest. O clube ainda não anunciou. Apuração de Leonardo Baran.",
   "s": "assinar",
   "t": "Vasco acerta a compra em definitivo do lateral Cuiabano",
-  "u": "https://1news.correiobraziliense.com.br/noticia/917454/esportes/vasco-acerta-compra-de-lateral-e-prepara-anuncio-oficial-30122026"
+  "u": "https://1news.correiobraziliense.com.br/noticia/917454/esportes/vasco-acerta-compra-de-lateral-e-prepara-anuncio-oficial-30122026",
+  "v": [
+   {
+    "de": "VAS",
+    "id": 116065,
+    "n": "Cuiabano",
+    "para": "VAS",
+    "z": "LE"
+   }
+  ]
  },
  "20261230-emerson-palmieri-santos": {
   "c": [
@@ -2522,7 +2773,15 @@
   "r": "Aos 31 anos, ele retorna dez anos depois da primeira passagem. O contrato vai até o fim de 2028.",
   "s": "fechado",
   "t": "Remo anuncia a volta do atacante Marcinho",
-  "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/"
+  "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/",
+  "v": [
+   {
+    "de": "",
+    "n": "Marcinho",
+    "para": "REM",
+    "z": "ATA"
+   }
+  ]
  },
  "20261230-melk-gremio": {
   "c": [
@@ -2632,6 +2891,7 @@
     "de": "CRU",
     "id": 93478,
     "n": "Wanderson",
+    "ng": 1,
     "para": "VIT"
    }
   ]
@@ -2687,7 +2947,27 @@
   "r": "Os contratos acabam hoje. A conversa com André Ramalho é a mais adiantada. Lingard e Hugo Farias não ficam.",
   "s": "negociando",
   "t": "Corinthians tenta renovar com Ramalho, Angileri e Vitinho",
-  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/31/corinthians-chega-ao-ultimo-dia-de-2026-com-9-contratos-acabando-confira-os-detalhes/"
+  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/31/corinthians-chega-ao-ultimo-dia-de-2026-com-9-contratos-acabando-confira-os-detalhes/",
+  "v": [
+   {
+    "de": "COR",
+    "id": 92440,
+    "n": "André Ramalho",
+    "para": "COR"
+   },
+   {
+    "de": "COR",
+    "id": 98720,
+    "n": "Angileri",
+    "para": "COR"
+   },
+   {
+    "de": "COR",
+    "id": 78435,
+    "n": "Vitinho",
+    "para": "COR"
+   }
+  ]
  },
  "20261231-gui-lobo-chapecoense": {
   "c": [
