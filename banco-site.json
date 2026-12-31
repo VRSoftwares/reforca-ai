@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T11:30:00Z",
+ "em": "2026-12-31T13:28:00Z",
  "les": [
   {
    "fora": 1,
@@ -273,6 +273,14 @@
    "para": "NAU",
    "u": "https://www.diariodepernambuco.com.br/esportes-dp/nautico/2026/12/11732780-nautico-anuncia-contratacao-do-atacante-kleiton-pego-ex-paysandu.html",
    "z": "PD"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "Diario de Pernambuco",
+   "id": 9000031,
+   "o": "LON",
+   "para": "STA",
+   "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732773-santa-cruz-oficializa-contratacao-do-volante-joao-vitor-destaque-do-londrina-na-serie-b.html"
   }
  ]
 }

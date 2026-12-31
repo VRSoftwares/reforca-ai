@@ -1936,6 +1936,32 @@
    }
   ]
  },
+ "20261230-avila-atletico-mg": {
+  "c": [
+   "CAM"
+  ],
+  "d": "2026-12-30",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "Ajax",
+    "n": "Gastón Ávila"
+   }
+  ],
+  "o": 0,
+  "r": "A conversa está no começo. O Ajax pede € 7 milhões, e o River Plate também tem interesse. Apuração da RTI Esporte.",
+  "s": "interesse",
+  "t": "Atlético-MG faz contatos pelo zagueiro Gastón Ávila, do Ajax",
+  "u": "https://www.terra.com.br/esportes/atletico-mg/atletico-mg-encontra-obstaculo-milionario-para-contratar-zagueiro-do-ajax,aa95f8f135a48967dfa1718145f7732fkhu7essr.html",
+  "v": [
+   {
+    "de": "Ajax",
+    "n": "Gastón Ávila",
+    "para": "CAM",
+    "z": "ZE"
+   }
+  ]
+ },
  "20261230-baptistella-palmeiras": {
   "c": [
    "PAL",
@@ -2199,6 +2225,32 @@
     "id": 81091,
     "n": "Jair",
     "para": "BOT"
+   }
+  ]
+ },
+ "20261230-joao-vitor-santa-cruz": {
+  "c": [
+   "STA"
+  ],
+  "d": "2026-12-30",
+  "f": "Diario de Pernambuco",
+  "j": [
+   {
+    "k": "STA",
+    "n": "João Vitor"
+   }
+  ],
+  "o": 1,
+  "r": "Aos 28 anos, ele foi destaque do Londrina na Série B. O tempo de contrato não foi informado.",
+  "s": "fechado",
+  "t": "Santa Cruz oficializa o volante João Vitor, ex-Londrina",
+  "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732773-santa-cruz-oficializa-contratacao-do-volante-joao-vitor-destaque-do-londrina-na-serie-b.html",
+  "v": [
+   {
+    "de": "LON",
+    "id": 9000031,
+    "n": "João Vitor",
+    "para": "STA"
    }
   ]
  },
