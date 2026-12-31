@@ -435,6 +435,32 @@
    }
   ]
  },
+ "20261223-carrillo-alianza": {
+  "c": [
+   "COR"
+  ],
+  "d": "2026-12-23",
+  "f": "ESPN Deportes",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Carrillo"
+   }
+  ],
+  "o": 0,
+  "r": "O acordo seria de duas temporadas, com opção de uma terceira. Falta a assinatura.",
+  "s": "assinar",
+  "t": "Carrillo deve trocar o Corinthians pelo Alianza Lima",
+  "u": "https://espndeportes.espn.com/futbol/brasil/nota/_/id/17671401/andre-carrillo-a-un-paso-de-volver-a-alianza-lima",
+  "v": [
+   {
+    "de": "COR",
+    "id": 77485,
+    "n": "Carrillo",
+    "para": "Alianza Lima"
+   }
+  ]
+ },
  "20261223-santos-renovacoes": {
   "c": [
    "SAN"
@@ -1910,6 +1936,25 @@
    }
   ]
  },
+ "20261230-baptistella-palmeiras": {
+  "c": [
+   "PAL",
+   "CRU"
+  ],
+  "d": "2026-12-30",
+  "f": "O Tempo",
+  "j": [
+   {
+    "k": "PAL",
+    "n": "Baptistella"
+   }
+  ],
+  "o": 0,
+  "r": "O meia de 19 anos, cria do Cruzeiro, vem emprestado pelo Metalist para o sub-20, com opção de compra de € 4 milhões.",
+  "s": "assinar",
+  "t": "Cauan Baptistella já treina no Palmeiras, sem anúncio",
+  "u": "https://www.otempo.com.br/sports/cruzeiro/2026/12/30/cria-do-cruzeiro-cauan-baptistella-ja-treina-com-o-elenco-do-palmeiras"
+ },
  "20261230-cabral-martins-botafogo": {
   "c": [
    "BOT"
@@ -2363,6 +2408,59 @@
     "id": 100652,
     "n": "Yuri Alberto",
     "para": "Sevilla"
+   }
+  ]
+ },
+ "20261231-corinthians-renovacoes": {
+  "c": [
+   "COR"
+  ],
+  "d": "2026-12-31",
+  "f": "ABCD Jornal",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Ramalho"
+   },
+   {
+    "k": "COR",
+    "n": "Angileri"
+   },
+   {
+    "k": "COR",
+    "n": "Vitinho"
+   }
+  ],
+  "o": 0,
+  "r": "Os contratos acabam hoje. A conversa com André Ramalho é a mais adiantada. Lingard e Hugo Farias não ficam.",
+  "s": "negociando",
+  "t": "Corinthians tenta renovar com Ramalho, Angileri e Vitinho",
+  "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/31/corinthians-chega-ao-ultimo-dia-de-2026-com-9-contratos-acabando-confira-os-detalhes/"
+ },
+ "20261231-kaio-cesar-vasco": {
+  "c": [
+   "COR",
+   "VAS"
+  ],
+  "d": "2026-12-31",
+  "f": "TV Sim Brasil",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Kaio César"
+   }
+  ],
+  "o": 0,
+  "r": "O Corinthians perdeu o prazo de compra, de € 6 milhões por 50% dos direitos, e tenta um novo acordo.",
+  "s": "negociando",
+  "t": "Corinthians e Vasco disputam Kaio César, do Al-Hilal",
+  "u": "https://tvsimbrasil.com.br/sp/sao-paulo/esportes/noticia/2026/12/31/corinthians-perde-5-jogadores-luta-manter-outros",
+  "v": [
+   {
+    "de": "COR",
+    "id": 118844,
+    "n": "Kaio César",
+    "para": "VAS"
    }
   ]
  }
