@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T13:28:00Z",
+ "em": "2026-12-31T15:29:00Z",
  "les": [
   {
    "fora": 1,
@@ -281,6 +281,17 @@
    "o": "LON",
    "para": "STA",
    "u": "https://www.diariodepernambuco.com.br/esportes-dp/santa-cruz/2026/12/11732773-santa-cruz-oficializa-contratacao-do-volante-joao-vitor-destaque-do-londrina-na-serie-b.html"
+  },
+  {
+   "d": "2026-12-31",
+   "e": 11000000,
+   "f": "Economia e Sport",
+   "id": 145744,
+   "ks": "v",
+   "o": "Napoli",
+   "para": "FORA",
+   "u": "https://www.economiaesport.it/2026/12/31/napoli-andre-corinthians-cifre-ingaggio-contratto/",
+   "x": "€ 11 milhões"
   }
  ]
 }

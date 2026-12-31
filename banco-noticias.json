@@ -697,6 +697,24 @@
    }
   ]
  },
+ "20261227-coutinho-santos": {
+  "c": [
+   "SAN"
+  ],
+  "d": "2026-12-27",
+  "f": "Bolavip",
+  "j": [
+   {
+    "k": "SAN",
+    "n": "Coutinho"
+   }
+  ],
+  "o": 0,
+  "r": "O acordo é de mais uma temporada. O clube ainda não anunciou.",
+  "s": "assinar",
+  "t": "Coutinho acerta renovação com o Santos até o fim de 2027",
+  "u": "https://br.bolavip.com/santos/santos-renovacao-coutinho-um-ano"
+ },
  "20261227-higor-luiz-sao-paulo": {
   "c": [
    "SAO",
@@ -721,6 +739,33 @@
     "id": 50002005,
     "n": "Higor Luiz",
     "para": "SAO"
+   }
+  ]
+ },
+ "20261227-jacy-santos": {
+  "c": [
+   "CFC",
+   "SAN"
+  ],
+  "d": "2026-12-27",
+  "f": "Placar",
+  "j": [
+   {
+    "k": "CFC",
+    "n": "Jacy"
+   }
+  ],
+  "o": 0,
+  "r": "O Santos ofereceu cerca de € 2,5 milhões. O Coritiba pediu € 3 milhões, bônus e parte de uma venda futura.",
+  "s": "negociando",
+  "t": "Coritiba recusa oferta do Santos pelo zagueiro Jacy",
+  "u": "https://placar.com.br/campeonatos-estaduais/coritiba-rejeita-oferta-do-santos-por-jacy-e-quer-renovar/",
+  "v": [
+   {
+    "de": "CFC",
+    "id": 97878,
+    "n": "Jacy",
+    "para": "SAN"
    }
   ]
  },
@@ -1233,29 +1278,29 @@
   "c": [
    "COR"
   ],
-  "d": "2026-12-29",
-  "f": "Correio Braziliense",
+  "d": "2026-12-31",
+  "f": "Economia e Sport",
   "j": [
    {
     "k": "COR",
     "n": "André"
    }
   ],
-  "o": 0,
-  "r": "Os exames do volante de 20 anos estão marcados para quarta-feira, 30. Os clubes ainda não anunciaram a venda.",
-  "s": "assinar",
-  "t": "André viaja à Itália para exames e assinatura com o Napoli",
+  "o": 1,
+  "r": "Contrato até junho de 2032. Segundo a imprensa italiana, são € 11 milhões fixos e mais € 2 milhões em bônus.",
+  "s": "fechado",
+  "t": "Napoli oficializa a compra de André, do Corinthians",
   "troca": [
    "Corinthians acerta a venda de André ao Napoli"
   ],
-  "u": "https://1news.correiobraziliense.com.br/noticia/917310/esportes/andre-embarca-para-fechar-com-clube-italiano-e-corinthians-espera-o-pix-29122026",
+  "u": "https://www.economiaesport.it/2026/12/31/napoli-andre-corinthians-cifre-ingaggio-contratto/",
   "v": [
    {
     "de": "COR",
     "id": 145744,
     "n": "André",
     "para": "Napoli",
-    "x": "€ 13 milhões"
+    "x": "€ 11 milhões"
    }
   ]
  },
@@ -2141,6 +2186,32 @@
     "n": "Vinicius Ferrari",
     "para": "CRI",
     "z": "GOL"
+   }
+  ]
+ },
+ "20261230-emerson-palmieri-santos": {
+  "c": [
+   "SAN"
+  ],
+  "d": "2026-12-30",
+  "f": "Revista Oeste",
+  "j": [
+   {
+    "k": "Olympique",
+    "n": "E. Palmieri"
+   }
+  ],
+  "o": 0,
+  "r": "Falta o Olympique de Marselha liberar o jogador, que tem contrato até junho de 2027.",
+  "s": "assinar",
+  "t": "Santos tem acordo verbal com o lateral Emerson Palmieri",
+  "u": "https://revistaoeste.com/esporte/mercado-da-bola-do-santos-2027-contratacoes-quem-chega-e-quem-sai/",
+  "v": [
+   {
+    "de": "Olympique de Marselha",
+    "n": "Emerson Palmieri",
+    "para": "SAN",
+    "z": "LE"
    }
   ]
  },
