@@ -43,6 +43,33 @@
   "t": "Remo contrata Ítalo Carvalho, ex-atacante do Paysandu",
   "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783"
  },
+ "20261215-martinelli-palmeiras": {
+  "c": [
+   "FLU",
+   "PAL"
+  ],
+  "d": "2026-12-15",
+  "f": "Placar",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "Martinelli"
+   }
+  ],
+  "o": 0,
+  "r": "O Fluminense ouviria ofertas a partir de € 20 milhões, mas ainda não recebeu proposta oficial.",
+  "s": "interesse",
+  "t": "Palmeiras quer Martinelli, e Fluminense pede € 22 milhões",
+  "u": "https://placar.com.br/mercado-da-bola/fluminense-define-piso-de-22-milhoes-de-euros-por-martinelli/",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 109573,
+    "n": "Martinelli",
+    "para": "PAL"
+   }
+  ]
+ },
  "20261216-chapecoense-tres": {
   "c": [
    "CHA",
@@ -631,6 +658,33 @@
     "n": "Renan Peixoto",
     "para": "VIL",
     "z": "CA"
+   }
+  ]
+ },
+ "20261226-jemmes-sao-paulo": {
+  "c": [
+   "SAO",
+   "FLU"
+  ],
+  "d": "2026-12-26",
+  "f": "Lance!",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "Jemmes"
+   }
+  ],
+  "o": 0,
+  "r": "O Fluminense recusa emprestar e só aceita vender, por valor acima do que o São Paulo quer pagar.",
+  "s": "interesse",
+  "t": "São Paulo quer o zagueiro Jemmes, mas o Fluminense resiste",
+  "u": "https://www.lance.com.br/futebol-nacional/rafael-guanaes-pede-e-sao-paulo-tenta-contratacao-de-zagueiro-do-fluminense.html",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 132553,
+    "n": "Jemmes",
+    "para": "SAO"
    }
   ]
  },
@@ -2190,6 +2244,24 @@
    }
   ]
  },
+ "20261230-cuiabano-vasco": {
+  "c": [
+   "VAS"
+  ],
+  "d": "2026-12-30",
+  "f": "Correio Braziliense",
+  "j": [
+   {
+    "k": "VAS",
+    "n": "Cuiabano"
+   }
+  ],
+  "o": 0,
+  "r": "Ele estava emprestado pelo Nottingham Forest. O clube ainda não anunciou. Apuração de Leonardo Baran.",
+  "s": "assinar",
+  "t": "Vasco acerta a compra em definitivo do lateral Cuiabano",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917454/esportes/vasco-acerta-compra-de-lateral-e-prepara-anuncio-oficial-30122026"
+ },
  "20261230-emerson-palmieri-santos": {
   "c": [
    "SAN"
@@ -2478,6 +2550,34 @@
     "n": "Mateo Peralta",
     "para": "BOT",
     "z": "MC"
+   }
+  ]
+ },
+ "20261230-riquelme-bragantino": {
+  "c": [
+   "FLU",
+   "RBB"
+  ],
+  "d": "2026-12-30",
+  "f": "Placar",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "Riquelme F."
+   }
+  ],
+  "o": 0,
+  "r": "Seriam € 8 milhões por 80% dos direitos. Faltam os exames e a assinatura. Apuração de André Hernan.",
+  "s": "assinar",
+  "t": "Fluminense acerta a venda de Riquelme Felipe ao Bragantino",
+  "u": "https://placar.com.br/brasileirao/fluminense-encaminha-venda-de-riquelme-felipe-a-clube-da-serie-a/?media=tv&content=geral",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 140484,
+    "n": "Riquelme Felipe",
+    "para": "RBB",
+    "x": "€ 8 milhões"
    }
   ]
  },
