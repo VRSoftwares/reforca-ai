@@ -454,19 +454,19 @@
    "MIR",
    "VAS"
   ],
-  "d": "2026-12-22",
-  "f": "Agenda do Poder",
+  "d": "2026-12-31",
+  "f": "Futebol Interior",
   "j": [
    {
     "k": "VAS",
     "n": "Spinelli"
    }
   ],
-  "o": 0,
-  "r": "O Vasco aceitou a proposta, válida até o fim de 2027. Ainda falta o anúncio. Informações do ge e de O Dia.",
-  "s": "assinar",
-  "t": "Vasco encaminha empréstimo de Spinelli ao Mirassol",
-  "u": "https://agendadopoder.com.br/spinelli-vasco-emprestimo-mirassol/",
+  "o": 1,
+  "r": "O centroavante argentino de 29 anos fica no Mirassol até o fim de 2027.",
+  "s": "emprestado",
+  "t": "Mirassol oficializa Spinelli, emprestado pelo Vasco",
+  "u": "https://www.futebolinterior.com.br/mirassol-contratacao-spinelli-vasco/",
   "v": [
    {
     "de": "VAS",
@@ -2993,6 +2993,42 @@
     "id": 50004008,
     "n": "Gui Lobo",
     "para": "CHA"
+   }
+  ]
+ },
+ "20261231-inter-limeira-renova": {
+  "c": [
+   "ILI"
+  ],
+  "d": "2026-12-31",
+  "f": "Futebol Interior",
+  "j": [
+   {
+    "k": "ILI",
+    "n": "Yan Silva"
+   },
+   {
+    "k": "ILI",
+    "n": "L. Buchecha"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral e o volante, que participaram do acesso à Série B, ficam para 2027.",
+  "s": "renovacao",
+  "t": "Inter de Limeira renova com Yan Silva e Lucas Buchecha",
+  "u": "https://www.futebolinterior.com.br/inter-de-limeira-renova-lateral-volante/",
+  "v": [
+   {
+    "de": "ILI",
+    "id": 50503008,
+    "n": "Yan Silva",
+    "para": "ILI"
+   },
+   {
+    "de": "ILI",
+    "id": 50503025,
+    "n": "Lucas Buchecha",
+    "para": "ILI"
    }
   ]
  },
