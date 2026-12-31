@@ -1,4 +1,22 @@
 {
+ "20261212-italo-remo": {
+  "c": [
+   "REM"
+  ],
+  "d": "2026-12-12",
+  "f": "O Liberal",
+  "j": [
+   {
+    "k": "REM",
+    "n": "Í. Carvalho"
+   }
+  ],
+  "o": 1,
+  "r": "Ele tem 30 anos e assinou até 2028. Estava no Paysandu por empréstimo do Volta Redonda.",
+  "s": "fechado",
+  "t": "Remo contrata Ítalo Carvalho, ex-atacante do Paysandu",
+  "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783"
+ },
  "20261216-chapecoense-tres": {
   "c": [
    "CHA",
@@ -18,6 +36,34 @@
   "s": "fechado",
   "t": "Chapecoense traz Reginaldo, Nathan Camargo e Parede",
   "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/apos-dupla-ex-vila-bicampeao-pelo-atletico-reforca-chapecoense-para-temporada-2027/"
+ },
+ "20261216-cuiaba-mancha": {
+  "c": [
+   "CUI",
+   "CHA"
+  ],
+  "d": "2026-12-16",
+  "f": "Só Notícias",
+  "j": [
+   {
+    "k": "CHA",
+    "n": "Mancha"
+   }
+  ],
+  "o": 0,
+  "r": "O jogador de 25 anos ainda não foi anunciado. O clube também espera o goleiro Luiz Daniel, do Botafogo-PB.",
+  "s": "assinar",
+  "t": "Cuiabá acerta com o lateral Mancha, da Chapecoense",
+  "u": "https://www.sonoticias.com.br/esportes/cuiaba-encaminha-contratacoes-de-lateral-e-volante-para-a-temporada-2027/",
+  "v": [
+   {
+    "de": "CHA",
+    "id": 111279,
+    "n": "Mancha",
+    "para": "CUI",
+    "z": "LE"
+   }
+  ]
  },
  "20261217-ramon-propostas": {
   "c": [
@@ -89,6 +135,60 @@
     "n": "Bernardo",
     "para": "FER",
     "z": "VOL"
+   }
+  ]
+ },
+ "20261218-pedro-cska": {
+  "c": [
+   "FLA"
+  ],
+  "d": "2026-12-18",
+  "f": "CartaCapital",
+  "j": [
+   {
+    "k": "FLA",
+    "n": "Pedro"
+   }
+  ],
+  "o": 0,
+  "r": "O empresário do atacante confirmou o interesse do clube russo. Não há valores divulgados. Apuração de Venê Casagrande.",
+  "s": "interesse",
+  "t": "CSKA conversa para tirar Pedro do Flamengo",
+  "u": "https://www.cartacapital.com.br/esporte/empresario-de-idolo-do-flamengo-confirma-proposta-de-gigante-europeu/",
+  "v": [
+   {
+    "de": "FLA",
+    "id": 94583,
+    "n": "Pedro",
+    "para": "CSKA Moscou"
+   }
+  ]
+ },
+ "20261218-tito-remo": {
+  "c": [
+   "REM",
+   "ACG"
+  ],
+  "d": "2026-12-18",
+  "f": "Diário do Pará",
+  "j": [
+   {
+    "k": "ACG",
+    "n": "Tito"
+   }
+  ],
+  "o": 0,
+  "r": "Ele já está no clube e só será anunciado se passar nos testes físicos e médicos.",
+  "s": "assinar",
+  "t": "Remo encaminha o zagueiro Tito, do Atlético-GO",
+  "u": "https://diariodopara.com.br/bola/remo-encaminha-contratacao-de-zagueiro-que-disputou-a-serie-b-pelo-atletico-go/",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 50005008,
+    "n": "Tito",
+    "para": "REM",
+    "z": "ZD"
    }
   ]
  },
@@ -830,6 +930,44 @@
     "n": "Marcelinho Braz",
     "para": "VIT",
     "z": "PD"
+   }
+  ]
+ },
+ "20261228-maringa-dois": {
+  "c": [
+   "MAR",
+   "ACG"
+  ],
+  "d": "2026-12-28",
+  "f": "Maringá Post",
+  "j": [
+   {
+    "k": "MAR",
+    "n": "Yuri Silva"
+   },
+   {
+    "k": "MAR",
+    "n": "M. Oliveira"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral vem por empréstimo do Atlético-GO, e o goleiro, do Alverca. O zagueiro Jesiel renovou até novembro de 2027.",
+  "s": "fechado",
+  "t": "Maringá anuncia Yuri Silva e o goleiro Mateus Oliveira",
+  "u": "https://maringapost.com.br/2026/12/28/maringa-fc-anuncia-dois-reforcos-e-renova-contrato-com-o-zagueiro-jesiel-para-2027/",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 30078335,
+    "n": "Yuri",
+    "para": "MAR"
+   },
+   {
+    "de": "Alverca",
+    "id": 61000018,
+    "n": "Mateus Oliveira",
+    "para": "MAR",
+    "z": "GOL"
    }
   ]
  },
@@ -1903,6 +2041,24 @@
     "para": "GRE"
    }
   ]
+ },
+ "20261230-marcinho-remo": {
+  "c": [
+   "REM"
+  ],
+  "d": "2026-12-30",
+  "f": "Diário do Pará",
+  "j": [
+   {
+    "k": "REM",
+    "n": "Marcinho"
+   }
+  ],
+  "o": 1,
+  "r": "Aos 31 anos, ele retorna dez anos depois da primeira passagem. O contrato vai até o fim de 2028.",
+  "s": "fechado",
+  "t": "Remo anuncia a volta do atacante Marcinho",
+  "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/"
  },
  "20261230-peralta-botafogo": {
   "c": [

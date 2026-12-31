@@ -1,5 +1,5 @@
 {
- "em": "2026-12-30T23:32:00Z",
+ "em": "2026-12-31T01:31:00Z",
  "les": [
   {
    "fora": 1,
@@ -218,6 +218,26 @@
    "para": "CRB",
    "u": "https://www.br104.com.br/esporte/cidades/como-esta-ficando-o-crb-para-2027-veja-a-provavel-formacao-e-os-reforcos",
    "z": "PE"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "Diário do Pará",
+   "i": 31,
+   "n": "Marcinho",
+   "para": "REM",
+   "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/",
+   "z": "ATA"
+  },
+  {
+   "d": "2026-12-12",
+   "f": "O Liberal",
+   "i": 30,
+   "kc": "d",
+   "n": "Ítalo Carvalho",
+   "o": "Volta Redonda",
+   "para": "REM",
+   "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783",
+   "z": "CA"
   }
  ]
 }
