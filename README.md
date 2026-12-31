@@ -35,12 +35,13 @@ Em `banco-noticias.json`, copie uma notícia existente, troque o identificador (
 | Campo | O que é |
 |---|---|
 | `d` | data, `AAAA-MM-DD` |
-| `s` | `especulado`, `interesse`, `negociando`, `assinar`, `fechado`, `emprestado` ou `renovacao` |
+| `s` | `especulado`, `interesse`, `negociando`, `assinar`, `fechado`, `emprestado`, `renovacao` ou `negociavel` (o clube aceita negociar: vira etiqueta no elenco e nas indicações, sem cartão) |
 | `o` | 1 se o clube anunciou, 0 se é relato da imprensa. Só com 1 aparece como "Fechado" |
 | `c` | siglas dos clubes, primeiro o que contrata |
 | `t`, `r` | título e resumo, com palavras próprias |
 | `f`, `u` | veículo e link da matéria |
 | `j` | jogadores na imagem: `n` nome, `k` último clube |
+| `v` | **obrigatório em notícia de jogador**: uma linha por jogador, com `n` nome, `id` código na base (se houver), `de` origem, `para` destino, `z` posição, `s` status só dele, `x` valor pago e `ng` 1 se o clube aceita vender. Clube das Séries A e B vai pela sigla. Quem fica no clube tem `de` igual a `para`. O que a fonte não informa fica vazio, sem deduzir |
 | `troca` | título exato da notícia antiga que esta substitui |
 
 Depois, mude `em`, no `banco-site.json`, para a hora atual (em UTC). Só entra notícia com fonte e link. Se uma vírgula ou aspas faltar, o site abre sem as novidades: confira o Console.
