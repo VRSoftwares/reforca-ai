@@ -1,4 +1,30 @@
 {
+ "20261211-cubas-athletico": {
+  "c": [
+   "CAP"
+  ],
+  "d": "2026-12-11",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "Vancouver Whitecaps",
+    "n": "A. Cubas"
+   }
+  ],
+  "o": 0,
+  "r": "O paraguaio joga no Vancouver Whitecaps, da MLS. A negociação é considerada complexa.",
+  "s": "negociando",
+  "t": "Athletico volta a negociar com o volante Andrés Cubas",
+  "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/athletico-retoma-negociacao-por-volante-que-disputou-a-copa-do-mundo,070dff1ad1e89a17fa4e7f52e36adaf5xntohejl.html",
+  "v": [
+   {
+    "de": "Vancouver Whitecaps",
+    "n": "Andrés Cubas",
+    "para": "CAP",
+    "z": "VOL"
+   }
+  ]
+ },
  "20261212-italo-remo": {
   "c": [
    "REM"
@@ -579,6 +605,32 @@
     "n": "Renan Peixoto",
     "para": "VIL",
     "z": "CA"
+   }
+  ]
+ },
+ "20261226-wallace-benfica": {
+  "c": [
+   "GRE"
+  ],
+  "d": "2026-12-26",
+  "f": "CNN Brasil",
+  "j": [
+   {
+    "k": "GRE",
+    "n": "Wallace"
+   }
+  ],
+  "o": 0,
+  "r": "Não há proposta oficial. O Grêmio pede € 20 milhões para liberar o jogador.",
+  "s": "interesse",
+  "t": "Benfica sonda Wallace, zagueiro do Grêmio",
+  "u": "https://cnnbrasil.com.br/esportes/futebol/gremio/benfica-negocia-contratacao-de-wallace-zagueiro-destaque-do-gremio",
+  "v": [
+   {
+    "de": "GRE",
+    "id": 130307,
+    "n": "Wallace",
+    "para": "Benfica"
    }
   ]
  },
@@ -1218,6 +1270,32 @@
    }
   ]
  },
+ "20261229-bobadilla-krasnodar": {
+  "c": [
+   "SAO"
+  ],
+  "d": "2026-12-29",
+  "f": "Terra",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "Bobadilla"
+   }
+  ],
+  "o": 0,
+  "r": "O valor não foi divulgado. O São Paulo, dono de 60% dos direitos, quer ao menos € 20 milhões. O Betis também tem interesse.",
+  "s": "negociando",
+  "t": "Krasnodar faz proposta por Bobadilla, do São Paulo",
+  "u": "https://www.terra.com.br/esportes/sao-paulo/krasnodar-apresenta-proposta-por-bobadilla-do-sao-paulo,7fb8adb3a619ccb1fcd671afaff304aa2ny68gmd.html",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 107873,
+    "n": "Bobadilla",
+    "para": "Krasnodar"
+   }
+  ]
+ },
  "20261229-crb-tres": {
   "c": [
    "CRB",
@@ -1670,19 +1748,19 @@
    "BOT",
    "CHA"
   ],
-  "d": "2026-12-29",
-  "f": "FogãoNET",
+  "d": "2026-12-30",
+  "f": "Lance!",
   "j": [
    {
-    "k": "CHA",
+    "k": "BOT",
     "n": "Túlio Ed."
    }
   ],
-  "o": 0,
-  "r": "O clube deve pagar a multa, estimada em R$ 8 milhões. A Chapecoense aguarda o pagamento para liberar os exames. Apuração de Venê Casagrande e da Rádio Chapecó.",
-  "s": "assinar",
-  "t": "Botafogo acerta com Túlio Eduardo, atacante da Chapecoense",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/chapecoense-aguarda-pagamento-liberar-tulio-eduardo-botafogo/",
+  "o": 1,
+  "r": "O jogador de 22 anos assinou até o fim de 2030. O clube pagou a multa, de R$ 8 milhões.",
+  "s": "fechado",
+  "t": "Botafogo anuncia o centroavante Túlio Eduardo, ex-Chapecoense",
+  "u": "https://www.lance.com.br/botafogo/botafogo-anuncia-tulio-eduardo-ex-chapecoense-como-reforco-para-2027.html",
   "v": [
    {
     "de": "CHA",
@@ -1788,6 +1866,32 @@
   "s": "especulado",
   "t": "Botafogo aceitaria negociar Arthur Cabral e Matheus Martins",
   "u": "https://www.fogaonet.com/noticias-do-botafogo/canal-botafogo-aceita-abrir-negociacao-montoro-danilo-ziyech-arthur-cabral-matheus-martins-pode-emprestar-alguns/"
+ },
+ "20261230-carrascal-krasnodar": {
+  "c": [
+   "FLA"
+  ],
+  "d": "2026-12-30",
+  "f": "Itatiaia",
+  "j": [
+   {
+    "k": "FLA",
+    "n": "Carrascal"
+   }
+  ],
+  "o": 0,
+  "r": "O clube russo conversa com os representantes do meia. Perguntado se segue em 2027, ele respondeu: \"Até agora sim\".",
+  "s": "interesse",
+  "t": "Alvo do Krasnodar, Carrascal diz que fica no Flamengo",
+  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/flamengo/cobicado-no-mercado-carrascal-abre-o-jogo-sobre-futuro-no-flamengo/",
+  "v": [
+   {
+    "de": "FLA",
+    "id": 105436,
+    "n": "Carrascal",
+    "para": "Krasnodar"
+   }
+  ]
  },
  "20261230-chico-da-costa-bolivar": {
   "c": [
