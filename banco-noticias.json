@@ -145,6 +145,34 @@
    }
   ]
  },
+ "20261218-douglas-mendes-cruzeiro": {
+  "c": [
+   "CRU",
+   "CAM",
+   "VIL"
+  ],
+  "d": "2026-12-18",
+  "f": "Lance!",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "D. Mendes"
+   }
+  ],
+  "o": 0,
+  "r": "O Cruzeiro está na frente, mas ainda não há proposta formal pelo zagueiro.",
+  "s": "interesse",
+  "t": "Cruzeiro e Atlético-MG querem Douglas Mendes, do Vila Nova",
+  "u": "https://www.lance.com.br/futebol-nacional/cruzeiro-e-atletico-mg-disputam-zagueiro-de-time-da-serie-a.html",
+  "v": [
+   {
+    "de": "VIL",
+    "id": 50002003,
+    "n": "Douglas Mendes",
+    "para": "CRU"
+   }
+  ]
+ },
  "20261218-ferroviaria-quatro": {
   "c": [
    "FER",
@@ -2040,8 +2068,8 @@
   "c": [
    "CAM"
   ],
-  "d": "2026-12-30",
-  "f": "Terra",
+  "d": "2026-12-31",
+  "f": "Diário do Grande ABC",
   "j": [
    {
     "k": "Ajax",
@@ -2049,10 +2077,10 @@
    }
   ],
   "o": 0,
-  "r": "A conversa está no começo. O Ajax pede € 7 milhões, e o River Plate também tem interesse. Apuração da RTI Esporte.",
-  "s": "interesse",
-  "t": "Atlético-MG faz contatos pelo zagueiro Gastón Ávila, do Ajax",
-  "u": "https://www.terra.com.br/esportes/atletico-mg/atletico-mg-encontra-obstaculo-milionario-para-contratar-zagueiro-do-ajax,aa95f8f135a48967dfa1718145f7732fkhu7essr.html",
+  "r": "Ainda não há proposta formal pelo zagueiro. O Ajax quer vender e pede € 7 milhões, e o River Plate também tem interesse.",
+  "s": "negociando",
+  "t": "Atlético-MG abre conversas por Gastón Ávila, do Ajax",
+  "u": "https://www.dgabc.com.br/Noticia/4377284/atletico-mg-abre-negociacoes-com-zagueiro-que-nao-deve-ficar-no-ajax",
   "v": [
    {
     "de": "Ajax",
@@ -2743,6 +2771,32 @@
     "id": 9000008,
     "n": "Maílton",
     "para": "VIL"
+   }
+  ]
+ },
+ "20261231-yuri-sena-america": {
+  "c": [
+   "VIT"
+  ],
+  "d": "2026-12-31",
+  "f": "O Tempo",
+  "j": [
+   {
+    "k": "VIT",
+    "n": "Yuri Sena"
+   }
+  ],
+  "o": 0,
+  "r": "Ele já passou nos exames e treina no América, que espera o fim do contrato, hoje, para anunciar.",
+  "s": "assinar",
+  "t": "Goleiro Yuri Sena troca o Vitória pelo América-MG",
+  "u": "https://www.otempo.com.br/sports/america/2026/12/31/america-prepara-anuncio-de-reforco-de-clube-da-serie-a-para-2027",
+  "v": [
+   {
+    "de": "VIT",
+    "n": "Yuri Sena",
+    "para": "América-MG",
+    "z": "GOL"
    }
   ]
  }
