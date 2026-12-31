@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T15:29:00Z",
+ "em": "2026-12-31T17:30:00Z",
  "les": [
   {
    "fora": 1,
@@ -292,6 +292,50 @@
    "para": "FORA",
    "u": "https://www.economiaesport.it/2026/12/31/napoli-andre-corinthians-cifre-ingaggio-contratto/",
    "x": "€ 11 milhões"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "Bolavip",
+   "id": 9000008,
+   "kc": "i",
+   "ks": "e",
+   "o": "SAO",
+   "para": "VIL",
+   "u": "https://br.bolavip.com/mercado-da-bola/mailton-vila-nova-lateral-2027"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "4oito",
+   "id": 50004008,
+   "kc": "k",
+   "ks": "v",
+   "o": "CRI",
+   "para": "CHA",
+   "u": "https://www.4oito.com.br/noticia/criciuma-confirma-venda-de-gui-lobo-a-chapecoense-apos-duas-temporadas-no-clube-carvoeiro-90751"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "FogãoNET",
+   "id": 97468,
+   "ks": "f",
+   "para": "FORA",
+   "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-comunica-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares/"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "Metrópoles",
+   "id": 81720,
+   "ks": "f",
+   "para": "FORA",
+   "u": "https://www.metropoles.com/esportes/corinthians-contratos-de-nove-jogadores-chegam-ao-fim-nesta-quinta-31-12"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "Metrópoles",
+   "id": 77485,
+   "ks": "f",
+   "para": "FORA",
+   "u": "https://www.metropoles.com/esportes/corinthians-contratos-de-nove-jogadores-chegam-ao-fim-nesta-quinta-31-12"
   }
  ]
 }

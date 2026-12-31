@@ -421,9 +421,9 @@
     "n": "Allan"
    }
   ],
-  "o": 0,
+  "o": 1,
   "r": "O contrato do volante termina em 31 de dezembro. Ele quer voltar à Europa, mas disse não ter proposta concreta.",
-  "s": "especulado",
+  "s": "fechado",
   "t": "Allan confirma que deixa o Botafogo",
   "u": "https://www.fogaonet.com/noticias-do-botafogo/allan-confirma-saida-botafogo-meu-ciclo-chegou-fim/",
   "v": [
@@ -1046,7 +1046,7 @@
   "c": [
    "BOT"
   ],
-  "d": "2026-12-28",
+  "d": "2026-12-31",
   "f": "FogãoNET",
   "j": [
    {
@@ -1054,14 +1054,15 @@
     "n": "Marçal"
    }
   ],
-  "o": 0,
-  "r": "O lateral e zagueiro tem 37 anos e contrato até o fim de dezembro. Apuração do Canal do Medeiros.",
-  "s": "especulado",
-  "t": "Marçal também não deve renovar com o Botafogo",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/mais-um-saida-botafogo-nao-vai-renovar-marcal/",
+  "o": 1,
+  "r": "Marçal, Allan, Edenílson, Júnior Santos e Tiquinho Soares não terão o contrato renovado.",
+  "s": "fechado",
+  "t": "Botafogo oficializa a saída de cinco jogadores",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-comunica-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares/",
   "v": [
    {
     "de": "BOT",
+    "id": 97468,
     "n": "Marçal",
     "para": ""
    }
@@ -1866,9 +1867,9 @@
     "n": "Tiquinho"
    }
   ],
-  "o": 0,
+  "o": 1,
   "r": "O clube decidiu não renovar com o atacante de 35 anos, que fica livre no mercado. Ele disse à ESPN que não esperava, mas aceita a decisão.",
-  "s": "especulado",
+  "s": "fechado",
   "t": "Tiquinho Soares deixa o Botafogo no fim do contrato",
   "u": "https://www.fogaonet.com/noticias-do-botafogo/tiquinho-soares-botafogo-nao-renovar-nao-esperava-triste/",
   "v": [
@@ -2560,6 +2561,33 @@
   "t": "Corinthians tenta renovar com Ramalho, Angileri e Vitinho",
   "u": "https://abcdjornal.com.br/esporte/noticia/2026/12/31/corinthians-chega-ao-ultimo-dia-de-2026-com-9-contratos-acabando-confira-os-detalhes/"
  },
+ "20261231-gui-lobo-chapecoense": {
+  "c": [
+   "CHA",
+   "CRI"
+  ],
+  "d": "2026-12-31",
+  "f": "4oito",
+  "j": [
+   {
+    "k": "CHA",
+    "n": "Gui Lobo"
+   }
+  ],
+  "o": 1,
+  "r": "O volante de 27 anos assina por três temporadas após os exames. O valor não foi divulgado, e o Criciúma mantém 10% dos direitos.",
+  "s": "fechado",
+  "t": "Criciúma confirma a venda de Gui Lobo à Chapecoense",
+  "u": "https://www.4oito.com.br/noticia/criciuma-confirma-venda-de-gui-lobo-a-chapecoense-apos-duas-temporadas-no-clube-carvoeiro-90751",
+  "v": [
+   {
+    "de": "CRI",
+    "id": 50004008,
+    "n": "Gui Lobo",
+    "para": "CHA"
+   }
+  ]
+ },
  "20261231-kaio-cesar-vasco": {
   "c": [
    "COR",
@@ -2584,6 +2612,37 @@
     "id": 118844,
     "n": "Kaio César",
     "para": "VAS"
+   }
+  ]
+ },
+ "20261231-mailton-vila-nova": {
+  "c": [
+   "VIL",
+   "SAO",
+   "FOR"
+  ],
+  "d": "2026-12-31",
+  "f": "Bolavip",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "Maílton"
+   }
+  ],
+  "o": 1,
+  "r": "Fica até dezembro de 2027. A opção de compra só vale se o Vila Nova seguir na Série A.",
+  "s": "emprestado",
+  "t": "Vila Nova anuncia o lateral Maílton, emprestado pelo São Paulo",
+  "troca": [
+   "Artilheiro Maílton está perto do Vila Nova"
+  ],
+  "u": "https://br.bolavip.com/mercado-da-bola/mailton-vila-nova-lateral-2027",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 9000008,
+    "n": "Maílton",
+    "para": "VIL"
    }
   ]
  }
