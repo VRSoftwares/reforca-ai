@@ -849,14 +849,14 @@ function montar(el,news){for(const e of el){for(const[a,b]of Object.entries(e.al
  for(const p of J)PM.set(p.id,p);for(const[c,e]of Object.entries(EL))for(const i of e.ids)CA.set(i,c);
  for(const p of J)if(p.s==='A'&&p.z){const k=p.c+p.z;if(!TOP[k]||p.j>TOP[k].j)TOP[k]=p}NEWS=NB=news.itens;NAT=news.em;projeta()}
 function movs(l){const reg=(c,t,p,o,m)=>{const e=EL[c];if(!e||e.mv.some(x=>x.t===t&&(x.i===p.id||x.n===p.n)))return;e.mv.unshift({t,n:p.n,i:p.id,...(o?{o}:{}),f:m.f,u:m.u,d:m.d,...(MOT[t][m['k'+t]]?{k:m['k'+t]}:{}),...(m.x?{x:String(m.x),e:+m.e||0}:{})})},sai=id=>{const c=CA.get(id);if(c){EL[c].ids=EL[c].ids.filter(x=>x!==id);EL[c].r.delete(id);CA.delete(id)}return c};
- for(const m of Array.isArray(l)?l:[]){if(m.para==='FIM'){sai(m.id);PM.delete(m.id);J=J.filter(p=>p.id!==m.id);continue}
+ for(const m of(Array.isArray(l)?l:[]).map(m=>({...m,id:al_(m.id)}))){if(m.para==='FIM'){sai(m.id);PM.delete(m.id);J=J.filter(p=>p.id!==m.id);continue}
   if(m.para==='FORA'){const p=PM.get(m.id),c=sai(m.id);if(p&&c){SAIU.set(m.id,c);reg(c,'s',p,m.o,m)}continue}
   if(!EL[m.para])continue;let id=m.id;if(id==null&&m.n&&ZI[m.z]){id=EL[m.para].ids.find(x=>nr(PM.get(x)?.n||'')===nr(String(m.n)))??70000000+[...String(m.n)+m.para].reduce((a,c)=>(a*31+c.charCodeAt())%9999999,7);if(!PM.has(id))PM.set(id,{id,n:String(m.n),nc:'',c:m.para,s:'N',p:ZI[m.z][4],z:m.z,i:+m.i||null,ax:{}})}
   const p=PM.get(id);if(!p||CA.get(id)===m.para)continue;const de=sai(id);if(de)reg(de,'s',p,m.para,m);reg(m.para,'c',p,de||m.o,m);EL[m.para].ids.push(id);EL[m.para].r.add(id);CA.set(id,m.para);SAIU.delete(id);p.fim=null;delete p.ct}mudou()}
 /* novidades desde a base: banco-noticias.json e banco-site.json (ver README) */
 async function nuvem(){try{
  const[d,q]=await Promise.all(['banco-site.json','banco-noticias.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(u+' '+r.status);return r.json()})));
- const nv=Object.values(q).filter(n=>n&&n.t&&n.d&&n.u).map(n=>({...n,d:String(n.d),c:Array.isArray(n.c)?n.c:[]})),fora=new Set(nv.flatMap(n=>[n.t,...(Array.isArray(n.troca)?n.troca:[])]));
+ const nv=Object.values(q).filter(n=>n&&n.t&&n.d&&n.u).map(n=>({...n,d:String(n.d),c:Array.isArray(n.c)?n.c:[],...(Array.isArray(n.v)?{v:n.v.map(q=>q?.id?{...q,id:al_(q.id)}:q)}:{})})),fora=new Set(nv.flatMap(n=>[n.t,...(Array.isArray(n.troca)?n.troca:[])]));
  if(nv.length)NEWS=[...nv,...NEWS.filter(n=>!fora.has(n.t))].filter(n=>n.s!=='retirar').sort((a,b)=>b.d.localeCompare(a.d));
  if(d.em)NAT=d.em;movs(d.movs);lesm(d.les);projeta()}catch(e){console.error(e)}
  for(const c of Object.keys(OPS))if(OPS[c].length){const a=st.clube;st.clube=c;limpa();st.clube=a}
