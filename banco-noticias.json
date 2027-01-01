@@ -3014,6 +3014,32 @@
    }
   ]
  },
+ "20261230-nino-vasco": {
+  "c": [
+   "VAS"
+  ],
+  "d": "2026-12-30",
+  "f": "NetVasco",
+  "j": [
+   {
+    "k": "Zenit",
+    "n": "Nino"
+   }
+  ],
+  "o": 0,
+  "r": "O Vasco acredita em acordo por cerca de € 12 milhões, mas ainda não fez proposta. Apuração do canal Na Torcida Vascaínos.",
+  "s": "interesse",
+  "t": "Vasco quer o zagueiro Nino, e Zenit pede € 15 milhões",
+  "u": "https://www.netvasco.com.br/nv/399119/zenit-pede-15-milhoes-de-euros-por-nino-mas-vasco-tenta-fechar-acordo-por-12-milhoes-de-euros",
+  "v": [
+   {
+    "de": "Zenit",
+    "n": "Nino",
+    "para": "VAS",
+    "z": "ZAG"
+   }
+  ]
+ },
  "20261230-paulo-vitor-goias": {
   "c": [
    "GOI",
@@ -3498,6 +3524,70 @@
     "n": "Yuri Sena",
     "para": "América-MG",
     "z": "GOL"
+   }
+  ]
+ },
+ "20270101-caio-paulista-gremio": {
+  "c": [
+   "GRE",
+   "PAL"
+  ],
+  "d": "2027-01-01",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "GRE",
+    "n": "C. Paulista"
+   }
+  ],
+  "o": 0,
+  "r": "O lateral estava emprestado e deve assinar por dois anos. Falta o anúncio do clube. Apuração de Venê Casagrande.",
+  "s": "assinar",
+  "t": "Grêmio acerta a compra de Caio Paulista com o Palmeiras",
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/gremio-acerta-palmeiras-contratacao-caio-paulista",
+  "v": [
+   {
+    "de": "GRE",
+    "id": 102318,
+    "n": "Caio Paulista",
+    "para": "GRE"
+   }
+  ]
+ },
+ "20270101-cruzeiro-alvos": {
+  "c": [
+   "CRU",
+   "CUI"
+  ],
+  "d": "2027-01-01",
+  "f": "O Tempo",
+  "j": [
+   {
+    "k": "CUI",
+    "n": "Lorenzo"
+   },
+   {
+    "k": "Burnley",
+    "n": "Igor Julio"
+   }
+  ],
+  "o": 0,
+  "r": "As propostas foram de cerca de US$ 2 milhões, e a conversa travou. O Cruzeiro também sondou o zagueiro Igor Julio, do Burnley.",
+  "s": "interesse",
+  "t": "Cuiabá recusa ofertas do Cruzeiro pelo lateral Lorenzo",
+  "u": "https://otempo.com.br/sports/cruzeiro/2027/1/1/cruzeiro-inicia-o-ano-de-2027-sem-nenhum-reforco-anunciado",
+  "v": [
+   {
+    "de": "CUI",
+    "n": "Lorenzo",
+    "para": "CRU",
+    "z": "LE"
+   },
+   {
+    "de": "Burnley",
+    "n": "Igor Julio",
+    "para": "CRU",
+    "z": "ZAG"
    }
   ]
  }
