@@ -1,5 +1,5 @@
 {
- "em": "2027-01-01T13:30:00Z",
+ "em": "2027-01-01T15:32:00Z",
  "les": [
   {
    "fora": 1,
@@ -367,6 +367,24 @@
    "para": "BOT",
    "u": "https://tmc.com.br/esporte/botafogo-oficializa-benedetti-como-quinto-reforco-para-2027/",
    "x": "US$ 150 mil"
+  },
+  {
+   "d": "2027-01-01",
+   "f": "FogãoNET",
+   "id": 101002,
+   "kc": "i",
+   "ks": "o",
+   "o": "CAM",
+   "para": "JUV",
+   "u": "https://www.fogaonet.com/noticias-do-botafogo/ex-botafogo-junior-santos-anunciado-reforco-juventude/"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "FogãoNET",
+   "id": 109987,
+   "ks": "r",
+   "para": "FORA",
+   "u": "https://www.fogaonet.com/noticias-do-botafogo/cristian-medina-assina-rescisao-contratual-nao-mais-jogador-botafogo/"
   }
  ]
 }

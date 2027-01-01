@@ -1460,7 +1460,7 @@
   "c": [
    "BOT"
   ],
-  "d": "2026-12-28",
+  "d": "2026-12-31",
   "f": "FogãoNET",
   "j": [
    {
@@ -1469,15 +1469,18 @@
    }
   ],
   "o": 0,
-  "r": "O Botafogo espera vender o meia de 19 anos por cerca de 25 milhões de euros. Apuração de Thiago Grachet e Wellington Arruda.",
-  "s": "especulado",
-  "t": "Napoli e River Plate disputam Montoro, do Botafogo",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/napoli-river-plate-frente-briga-alvaro-montoro-botafogo/",
+  "r": "A oferta é por um percentual alto dos direitos do meia de 19 anos. O Napoli também tem interesse. Apuração de César Luis Merlo e Germán García Grova.",
+  "s": "negociando",
+  "t": "River Plate oferece € 10 milhões por Montoro, do Botafogo",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/river-plate-envia-proposta-10-milhoes-botafogo-alvaro-montoro/",
   "v": [
    {
     "de": "BOT",
+    "id": 142890,
     "n": "Montoro",
-    "para": "Napoli ou River Plate"
+    "ng": 1,
+    "para": "River Plate",
+    "x": "€ 10 milhões"
    }
   ]
  },
@@ -1998,19 +2001,19 @@
    "JUV",
    "CAM"
   ],
-  "d": "2026-12-29",
-  "f": "No Ataque",
+  "d": "2027-01-01",
+  "f": "FogãoNET",
   "j": [
    {
-    "k": "BOT",
+    "k": "JUV",
     "n": "Júnior Santos"
    }
   ],
-  "o": 0,
-  "r": "As bases estão acertadas e falta concluir a assinatura. Em 2026 ele jogou emprestado ao Botafogo. Apuração da Itatiaia e do No Ataque.",
-  "s": "assinar",
-  "t": "Atlético-MG acerta empréstimo de Júnior Santos ao Juventude",
-  "u": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/29/atletico-encaminha-emprestimo-de-junior-santos-a-clube-da-serie-a/",
+  "o": 1,
+  "r": "O empréstimo vai até o fim de 2027. Em 2026 ele jogou emprestado ao Botafogo.",
+  "s": "emprestado",
+  "t": "Juventude anuncia Júnior Santos, emprestado pelo Atlético-MG",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/ex-botafogo-junior-santos-anunciado-reforco-juventude/",
   "v": [
    {
     "de": "CAM",
@@ -3120,6 +3123,33 @@
    }
   ]
  },
+ "20261231-amuzu-vasco": {
+  "c": [
+   "GRE",
+   "VAS"
+  ],
+  "d": "2026-12-31",
+  "f": "NetVasco",
+  "j": [
+   {
+    "k": "GRE",
+    "n": "Amuzu"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante não chegou a acordo para renovar com o Grêmio. O Vasco oferece três anos de contrato.",
+  "s": "negociando",
+  "t": "Vasco aumenta a proposta por Amuzu, do Grêmio",
+  "u": "https://www.netvasco.com.br/nv/399186/vasco-ve-negociacao-por-kaio-cesar-se-complicar-e-aumenta-proposta-por-amuzu",
+  "v": [
+   {
+    "de": "GRE",
+    "id": 142004,
+    "n": "Amuzu",
+    "para": "VAS"
+   }
+  ]
+ },
  "20261231-arthur-cabral-mexico": {
   "c": [
    "BOT"
@@ -3314,6 +3344,58 @@
    }
   ]
  },
+ "20261231-medina-botafogo": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-31",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Medina"
+   }
+  ],
+  "o": 0,
+  "r": "O meia assinou a rescisão em 30 de dezembro. River Plate e Al-Gharafa também têm interesse. Apuração de Matheus Mandy.",
+  "s": "negociando",
+  "t": "Medina rescinde com o Botafogo e negocia com o Inter Miami",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/cristian-medina-assina-rescisao-contratual-nao-mais-jogador-botafogo/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 109987,
+    "n": "Medina",
+    "para": "Inter Miami"
+   }
+  ]
+ },
+ "20261231-rwan-ludogorets": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-31",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Rwan Cruz"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante já estava emprestado ao clube búlgaro. A saída faz parte de um acordo sobre a dívida da compra dele. Apuração do ge.",
+  "s": "assinar",
+  "t": "Rwan Cruz rescinde com o Botafogo e fica no Ludogorets",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/contrato-rescindido-botafogo-rwan-cruz-assina-definitivo-ludogorets/",
+  "v": [
+   {
+    "de": "BOT",
+    "n": "Rwan Cruz",
+    "para": "Ludogorets",
+    "z": "CA"
+   }
+  ]
+ },
  "20261231-segovia-vasco": {
   "c": [
    "VAS"
@@ -3335,6 +3417,34 @@
     "de": "Inter Miami",
     "n": "Telasco Segovia",
     "para": "VAS"
+   }
+  ]
+ },
+ "20261231-sirio-botafogo": {
+  "c": [
+   "BOT",
+   "INT"
+  ],
+  "d": "2026-12-31",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "INT",
+    "n": "Filipe Sirio"
+   }
+  ],
+  "o": 0,
+  "r": "O contrato dele vai até julho de 2027, e um pré-contrato já seria possível. Apuração de Lucas Collar.",
+  "s": "interesse",
+  "t": "Botafogo quer o goleiro Filipe Sirio, do Internacional",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/goleiro-internacional-pedido-pezzolano-botafogo-assinar-pre-contrato-breve/",
+  "v": [
+   {
+    "de": "INT",
+    "id": 146964,
+    "n": "Filipe Sirio",
+    "para": "BOT",
+    "z": "GOL"
    }
   ]
  },
