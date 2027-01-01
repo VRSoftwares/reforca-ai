@@ -1,5 +1,5 @@
 {
- "em": "2026-12-31T23:35:00Z",
+ "em": "2027-01-01T01:30:00Z",
  "les": [
   {
    "fora": 1,
@@ -346,6 +346,27 @@
    "o": "VAS",
    "para": "MIR",
    "u": "https://www.futebolinterior.com.br/mirassol-contratacao-spinelli-vasco/"
+  },
+  {
+   "d": "2026-12-31",
+   "f": "Flashscore",
+   "id": 101314,
+   "kc": "l",
+   "ks": "f",
+   "o": "BAH",
+   "para": "BOT",
+   "u": "https://flashscore.com.br/noticias/futebol-brasileirao-serie-b-botafogo-anuncia-contratacao-de-ademir-ex-bahia-como-4-reforco-para-2027/rwiLRgLG"
+  },
+  {
+   "d": "2026-12-31",
+   "e": 136694,
+   "f": "TMC",
+   "id": 30094114,
+   "kc": "i",
+   "o": "Estudiantes",
+   "para": "BOT",
+   "u": "https://tmc.com.br/esporte/botafogo-oficializa-benedetti-como-quinto-reforco-para-2027/",
+   "x": "US$ 150 mil"
   }
  ]
 }

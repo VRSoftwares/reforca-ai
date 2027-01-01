@@ -679,19 +679,19 @@
   "j": [
    {
     "k": "CUI",
-    "n": "Raylan"
+    "n": "Railan"
    }
   ],
   "o": 0,
   "r": "Ele chega do Cuiabá para jogar o Baianão. A imprensa dá o negócio como certo, mas falta o anúncio.",
   "s": "assinar",
-  "t": "Lateral Raylan acerta a volta ao Vitória",
+  "t": "Lateral Railan acerta a volta ao Vitória",
   "u": "https://atarde.com.br/esportes/ecvitoria/vitoria-acerta-retorno-de-lateral-e-encaminha-atacante-para-o-baianao-1413756",
   "v": [
    {
     "de": "CUI",
     "id": 50013019,
-    "n": "Raylan",
+    "n": "Railan",
     "para": "VIT",
     "z": "LD"
    }
@@ -1124,22 +1124,23 @@
    "BOT",
    "BAH"
   ],
-  "d": "2026-12-28",
-  "f": "Revista Oeste",
+  "d": "2026-12-31",
+  "f": "Flashscore",
   "j": [
    {
     "k": "BAH",
     "n": "Ademir"
    }
   ],
-  "o": 0,
-  "r": "O acerto foi noticiado, mas o clube ainda não anunciou o atacante, que deixou o Bahia.",
-  "s": "assinar",
-  "t": "Ademir está a caminho do Botafogo",
-  "u": "https://revistaoeste.com/esporte/mercado-da-bola-do-botafogo-2027-contratacoes-quem-chega-e-quem-sai/",
+  "o": 1,
+  "r": "O quarto reforço do clube para 2027 assinou até o fim de 2028. O contrato com o Bahia chegou ao fim.",
+  "s": "fechado",
+  "t": "Botafogo anuncia o atacante Ademir, ex-Bahia",
+  "u": "https://flashscore.com.br/noticias/futebol-brasileirao-serie-b-botafogo-anuncia-contratacao-de-ademir-ex-bahia-como-4-reforco-para-2027/rwiLRgLG",
   "v": [
    {
     "de": "BAH",
+    "id": 101314,
     "n": "Ademir",
     "para": "BOT"
    }
@@ -1203,8 +1204,8 @@
   "c": [
    "BOT"
   ],
-  "d": "2026-12-28",
-  "f": "La Nación",
+  "d": "2026-12-31",
+  "f": "TMC",
   "j": [
    {
     "k": "Estudiantes",
@@ -1212,21 +1213,21 @@
     "z": "LE"
    }
   ],
-  "o": 0,
-  "r": "O lateral de 25 anos vem do Estudiantes por um ano, com opção de compra de 70% por € 1,5 milhão. Os clubes trocam documentos. Apuração de César Luis Merlo.",
-  "s": "assinar",
-  "t": "Botafogo acerta empréstimo do lateral Gastón Benedetti",
+  "o": 1,
+  "r": "Vem do Estudiantes por um ano, com opção de compra. Se o Botafogo subir para a Série A, a compra passa a ser obrigatória.",
+  "s": "emprestado",
+  "t": "Botafogo oficializa o lateral Gastón Benedetti",
   "troca": [
    "Botafogo avança por Gastón Benedetti e olha para Crystopher"
   ],
-  "u": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/",
+  "u": "https://tmc.com.br/esporte/botafogo-oficializa-benedetti-como-quinto-reforco-para-2027/",
   "v": [
    {
     "de": "Estudiantes",
     "id": 30094114,
     "n": "Gastón Benedetti",
     "para": "BOT",
-    "x": "€ 150 mil",
+    "x": "US$ 150 mil",
     "z": "LE"
    }
   ]
