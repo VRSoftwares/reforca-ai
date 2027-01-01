@@ -2924,6 +2924,33 @@
    }
   ]
  },
+ "20261231-arthur-cabral-mexico": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2026-12-31",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "A. Cabral"
+   }
+  ],
+  "o": 0,
+  "r": "O Botafogo pretende vender o centroavante nesta janela, e ele não se opõe a sair. O clube mexicano não foi informado. Apuração de Bernardo Gentile.",
+  "s": "especulado",
+  "t": "Arthur Cabral deve receber proposta do México",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/arthur-cabral-ve-fim-ciclo-botafogo-receber-proposta-mexico/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 92171,
+    "n": "Arthur Cabral",
+    "ng": 1,
+    "para": ""
+   }
+  ]
+ },
  "20261231-corinthians-renovacoes": {
   "c": [
    "COR"
