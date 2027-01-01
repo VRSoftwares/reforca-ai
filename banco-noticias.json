@@ -1,4 +1,30 @@
 {
+ "20261209-morisco-napoli": {
+  "c": [
+   "CFC"
+  ],
+  "d": "2026-12-09",
+  "f": "UmDois Esportes",
+  "j": [
+   {
+    "k": "CFC",
+    "n": "Morisco"
+   }
+  ],
+  "o": 0,
+  "r": "Coritiba e Napoli discutem a forma de pagamento, e a ida pode ficar para o meio de 2027. Apuração de Venê Casagrande.",
+  "s": "negociando",
+  "t": "Napoli negocia a compra do goleiro Pedro Morisco",
+  "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-encaminha-venda-goleiro-pedro-morisco-napoli/",
+  "v": [
+   {
+    "de": "CFC",
+    "id": 125803,
+    "n": "Pedro Morisco",
+    "para": "Napoli"
+   }
+  ]
+ },
  "20261211-cubas-athletico": {
   "c": [
    "CAP"
@@ -1484,6 +1510,32 @@
    }
   ]
  },
+ "20261228-santos-goleiro-goias": {
+  "c": [
+   "GOI"
+  ],
+  "d": "2026-12-28",
+  "f": "O Hoje",
+  "j": [
+   {
+    "k": "CAP",
+    "n": "Santos"
+   }
+  ],
+  "o": 0,
+  "r": "Aos 36 anos, ele não aceitou renovar com salário menor no Athletico. As conversas com o Goiás começaram, ainda sem acordo.",
+  "s": "negociando",
+  "t": "Goiás negocia com o goleiro Santos, ex-Athletico",
+  "u": "https://ohoje.com/2026/12/28/goias-negocia-contratacao-de-goleiro-campeao-olimpico-para-2027/",
+  "v": [
+   {
+    "de": "CAP",
+    "n": "Santos",
+    "para": "GOI",
+    "z": "GOL"
+   }
+  ]
+ },
  "20261228-tarzia-vitoria": {
   "c": [
    "VIT"
@@ -2838,6 +2890,33 @@
     "n": "Melk",
     "para": "GRE",
     "x": "R$ 6 milhões"
+   }
+  ]
+ },
+ "20261230-paulo-vitor-goias": {
+  "c": [
+   "GOI",
+   "ACG"
+  ],
+  "d": "2026-12-30",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "ACG",
+    "n": "Paulo Vítor"
+   }
+  ],
+  "o": 0,
+  "r": "Ele recusou renovar com o Atlético-GO, e o contrato acaba em junho. O clube só libera antes se receber. O Goiás sondou, mas ainda não fez oferta.",
+  "s": "interesse",
+  "t": "Goiás quer o goleiro Paulo Vítor, do Atlético-GO",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/atletico-go/com-impasse-paulo-vitor-adson-procura-novo-goleiro-atletico/",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 50005003,
+    "n": "Paulo Vítor",
+    "para": "GOI"
    }
   ]
  },
