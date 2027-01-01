@@ -104,6 +104,32 @@
    }
   ]
  },
+ "20261215-rezende-juventude": {
+  "c": [
+   "JUV"
+  ],
+  "d": "2026-12-15",
+  "f": "Correio",
+  "j": [
+   {
+    "k": "Qingdao West Coast",
+    "n": "Rezende"
+   }
+  ],
+  "o": 0,
+  "r": "Aos 31 anos, ele fica livre com o fim do contrato na China. A diretoria está otimista, mas o acordo não foi fechado.",
+  "s": "negociando",
+  "t": "Juventude negocia com o volante Rezende, ex-Bahia",
+  "u": "https://www.correio24horas.com.br/esportes/aos-31-anos-ex-volante-do-bahia-negocia-com-time-da-serie-a-para-voltar-ao-futebol-brasileiro-1226",
+  "v": [
+   {
+    "de": "Qingdao West Coast",
+    "n": "Rezende",
+    "para": "JUV",
+    "z": "VOL"
+   }
+  ]
+ },
  "20261216-chapecoense-tres": {
   "c": [
    "CHA",
@@ -2782,6 +2808,32 @@
    }
   ]
  },
+ "20261230-lavega-nacional": {
+  "c": [
+   "FLU"
+  ],
+  "d": "2026-12-30",
+  "f": "UmDois Esportes",
+  "j": [
+   {
+    "k": "CFC",
+    "n": "Lavega"
+   }
+  ],
+  "o": 0,
+  "r": "O vice-presidente do clube disse que procurou o empresário do atacante. O Fluminense ainda não recebeu proposta formal.",
+  "s": "interesse",
+  "t": "Nacional, do Uruguai, consulta por Lavega",
+  "u": "https://www.umdoisesportes.com.br/coritiba/futuro-lavega-reviravolta-saida-coritiba/",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 117930,
+    "n": "Lavega",
+    "para": "Nacional"
+   }
+  ]
+ },
  "20261230-lucas-freitas-ludogorets": {
   "c": [
    "VAS",
@@ -2890,6 +2942,45 @@
     "n": "Melk",
     "para": "GRE",
     "x": "R$ 6 milhões"
+   }
+  ]
+ },
+ "20261230-nata-geovany-atletico-go": {
+  "c": [
+   "ACG"
+  ],
+  "d": "2026-12-30",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "ACG",
+    "n": "Geovany S."
+   },
+   {
+    "k": "ACG",
+    "n": "Natã Felipe"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante foi comprado do Tubarão-SC por R$ 2 milhões, e o zagueiro do Juventude segue emprestado até o fim de 2027, segundo o site Mais Goiás.",
+  "s": "assinar",
+  "t": "Atlético-GO mantém Geovany Soares e Natã Felipe para 2027",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/valor-milionario-atletico-acerta-compra-atacante-emprestado-tubarao/",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 50005033,
+    "n": "Geovany Soares",
+    "para": "ACG",
+    "x": "R$ 2 milhões",
+    "z": "ATA"
+   },
+   {
+    "de": "ACG",
+    "id": 50005006,
+    "n": "Natã Felipe",
+    "para": "ACG",
+    "z": "ZAG"
    }
   ]
  },
