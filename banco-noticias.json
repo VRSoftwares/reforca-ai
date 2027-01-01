@@ -678,6 +678,33 @@
    }
   ]
  },
+ "20261223-yuri-alberto-flamengo": {
+  "c": [
+   "COR",
+   "FLA"
+  ],
+  "d": "2026-12-23",
+  "f": "ABC do ABC",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Yuri Alberto"
+   }
+  ],
+  "o": 0,
+  "r": "O Corinthians tem até 4 de janeiro para negociá-lo. Depois disso, ele fica livre. Apuração da ESPN com o advogado do atacante.",
+  "s": "interesse",
+  "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians",
+  "u": "https://abcdoabc.com.br/yuri-alberto-e-procurado-por-3-times-brasileiro/",
+  "v": [
+   {
+    "de": "COR",
+    "id": 100652,
+    "n": "Yuri Alberto",
+    "para": "FLA"
+   }
+  ]
+ },
  "20261224-goias-carius": {
   "c": [
    "GOI",
