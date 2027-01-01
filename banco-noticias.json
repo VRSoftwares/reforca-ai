@@ -1035,33 +1035,22 @@
  "20261227-mandaca-jaja-gremio": {
   "c": [
    "GRE",
-   "JUV",
    "REM"
   ],
   "d": "2026-12-27",
-  "f": "O Povo",
+  "f": "Itatiaia",
   "j": [
-   {
-    "k": "JUV",
-    "n": "Mandaca"
-   },
    {
     "k": "REM",
     "n": "Jajá"
    }
   ],
   "o": 0,
-  "r": "Os dois estão adiantados para 2027 e aguardam oficialização.",
+  "r": "O negócio está adiantado para 2027 e aguarda oficialização.",
   "s": "assinar",
-  "t": "Grêmio encaminha Mandaca e Jajá",
-  "u": "https://www.opovo.com.br/esportes/futebol/2026/12/27/mercado-da-bola-veja-as-contratacoes-dos-clubes-da-serie-a-2027.html",
+  "t": "Grêmio encaminha empréstimo do atacante Jajá, do Remo",
+  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/gremio/gremio-encaminha-contratacao-de-atacante-do-remo/",
   "v": [
-   {
-    "de": "JUV",
-    "id": 50001028,
-    "n": "Mandaca",
-    "para": "GRE"
-   },
    {
     "de": "REM",
     "id": 105048,
@@ -3303,6 +3292,33 @@
    }
   ]
  },
+ "20261231-igor-rabello-fluminense": {
+  "c": [
+   "FLU",
+   "CFC"
+  ],
+  "d": "2026-12-31",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "I. Rabello"
+   }
+  ],
+  "o": 0,
+  "r": "O zagueiro tem contrato até dezembro de 2027. Apuração de Venê Casagrande.",
+  "s": "especulado",
+  "t": "Igor Rabello recusa o Coritiba e deve seguir no Fluminense",
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/igor-rabello-rejeitou-proposta-coritiba-dois-anos",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 89493,
+    "n": "Igor Rabello",
+    "para": "FLU"
+   }
+  ]
+ },
  "20261231-inter-limeira-renova": {
   "c": [
    "ILI"
@@ -3527,6 +3543,63 @@
    }
   ]
  },
+ "20270101-adson-vasco": {
+  "c": [
+   "VAS",
+   "SAO"
+  ],
+  "d": "2027-01-01",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "VAS",
+    "n": "Adson"
+   }
+  ],
+  "o": 0,
+  "r": "O São Paulo cita salários e risco médico. O Vasco diz que o meia está apto. Apuração da ESPN e do UOL.",
+  "s": "especulado",
+  "t": "São Paulo e Vasco não fecham, e Adson deve ficar no Vasco",
+  "troca": [
+   "São Paulo encaminha empréstimo de Adson, do Vasco"
+  ],
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/vasco-sao-paulo-nao-acordo-adson-divergem-motivos",
+  "v": [
+   {
+    "de": "VAS",
+    "id": 111682,
+    "n": "Adson",
+    "para": "VAS"
+   }
+  ]
+ },
+ "20270101-alex-telles-palmeiras": {
+  "c": [
+   "PAL",
+   "BOT"
+  ],
+  "d": "2027-01-01",
+  "f": "Bolavip",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Alex Telles"
+   }
+  ],
+  "o": 0,
+  "r": "Não há proposta. A comissão técnica deve analisar o nome depois das férias.",
+  "s": "especulado",
+  "t": "Alex Telles é oferecido ao Palmeiras por intermediários",
+  "u": "https://br.bolavip.com/palmeiras/alex-telles-palmeiras-2027",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 72493,
+    "n": "Alex Telles",
+    "para": "PAL"
+   }
+  ]
+ },
  "20270101-caio-paulista-gremio": {
   "c": [
    "GRE",
@@ -3588,6 +3661,62 @@
     "n": "Igor Julio",
     "para": "CRU",
     "z": "ZAG"
+   }
+  ]
+ },
+ "20270101-mandaca-gremio": {
+  "c": [
+   "GRE",
+   "JUV"
+  ],
+  "d": "2027-01-01",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "JUV",
+    "n": "Mandaca"
+   }
+  ],
+  "o": 1,
+  "r": "Contrato até o fim de 2030. Chega sem custo de transferência, porque o vínculo com o Juventude acabou.",
+  "s": "fechado",
+  "t": "Grêmio anuncia o volante Mandaca, ex-Juventude",
+  "troca": [
+   "Grêmio encaminha Mandaca, Melk e Jajá"
+  ],
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/gremio-luis-mandaca-ex-juventude-contrato-2030",
+  "v": [
+   {
+    "de": "JUV",
+    "id": 50001028,
+    "n": "Mandaca",
+    "para": "GRE"
+   }
+  ]
+ },
+ "20270101-veiga-palmeiras": {
+  "c": [
+   "PAL"
+  ],
+  "d": "2027-01-01",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "América do México",
+    "n": "R. Veiga"
+   }
+  ],
+  "o": 1,
+  "r": "O América do México não exerceu a opção de compra. O contrato com o Palmeiras vai até o fim de 2028.",
+  "s": "fechado",
+  "t": "Palmeiras anuncia a volta do meia Raphael Veiga",
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/palmeiras-retorno-raphael-veiga-2027-sexta-1",
+  "v": [
+   {
+    "de": "América do México",
+    "n": "Raphael Veiga",
+    "para": "PAL",
+    "z": "MC"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "em": "2027-01-01T19:30:00Z",
+ "em": "2027-01-01T21:32:00Z",
  "les": [
   {
    "fora": 1,
@@ -385,6 +385,27 @@
    "ks": "r",
    "para": "FORA",
    "u": "https://www.fogaonet.com/noticias-do-botafogo/cristian-medina-assina-rescisao-contratual-nao-mais-jogador-botafogo/"
+  },
+  {
+   "d": "2027-01-01",
+   "f": "Antenados no Futebol",
+   "id": 50001028,
+   "kc": "l",
+   "ks": "f",
+   "o": "JUV",
+   "para": "GRE",
+   "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/gremio-luis-mandaca-ex-juventude-contrato-2030"
+  },
+  {
+   "d": "2027-01-01",
+   "f": "Antenados no Futebol",
+   "i": 31,
+   "kc": "b",
+   "n": "Raphael Veiga",
+   "o": "América do México",
+   "para": "PAL",
+   "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/palmeiras-retorno-raphael-veiga-2027-sexta-1",
+   "z": "MC"
   }
  ]
 }
