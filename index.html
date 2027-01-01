@@ -389,7 +389,7 @@ const FEM=new Set(['CHA','FER','ILI']),o_=(k,pre='')=>pre+(FEM.has(k)?'a ':'o ')
 const need=p=>{const z=st.pos&&hz(p,st.pos)?st.pos:p.z||p.zs?.[0];return(z?nz(z):cl().need?.[p.p])??50};
 /* patamar: maior valor de mercado da carreira contra o de quem o clube ja contratou (fonte/historico.py); pega o veterano caro que o valor atual esconde */
 const ptm=()=>Math.max(cl().tp?.[0]||0,vtE()*2.5),pat=p=>p.pk?p.pk/Math.max(ptm(),.1):0;
-const over=p=>Math.max(p.v?p.v/1e6/Math.max(vtE(),.05):0,pat(p)>1?pat(p):0),idd=p=>p.i;
+const over=p=>Math.max(p.v?p.v/1e6/Math.max(vtE(),.05):0,pat(p)>1?pat(p):0),idd=p=>{if(!p.nas)return p.i;const[a,m,d]=p.nas.split('-').map(Number),h=new Date;return h.getFullYear()-a-((h.getMonth()+1)*100+h.getDate()<m*100+d)}; /* nas = nascimento; sem ele vale a idade da base */
 /* passa do teto ou do patamar, e ainda não é do time */
 const caro=p=>over(p)>1&&!!EL[st.clube]&&!sq().L.has(p.id),tgc_=p=>caro(p)?`<span class="tg">${pat(p)>1?'Fora do patamar do clube':'Acima do teto'}</span>`:'';
 const EU=new Set(['Inglaterra','Espanha','Itália','Alemanha','França','Portugal','Holanda']),dif=p=>EU.has(p.lg)&&!CA.has(p.id)?(p.na==='X'?12:4)+(aj().orc<200?8:aj().orc<400?4:0):0;
