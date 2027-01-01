@@ -3314,6 +3314,30 @@
    }
   ]
  },
+ "20261231-segovia-vasco": {
+  "c": [
+   "VAS"
+  ],
+  "d": "2026-12-31",
+  "f": "NetVasco",
+  "j": [
+   {
+    "n": "Segovia"
+   }
+  ],
+  "o": 0,
+  "r": "O Vasco quer o meia Telasco Segovia, mas o clube americano só aceita vender em definitivo.",
+  "s": "interesse",
+  "t": "Inter Miami recusa emprestar Segovia ao Vasco",
+  "u": "https://www.netvasco.com.br/nv/399171/veja-quais-sao-as-pendencias-do-vasco-no-mercado-para-2027",
+  "v": [
+   {
+    "de": "Inter Miami",
+    "n": "Telasco Segovia",
+    "para": "VAS"
+   }
+  ]
+ },
  "20261231-yuri-sena-america": {
   "c": [
    "VIT"
