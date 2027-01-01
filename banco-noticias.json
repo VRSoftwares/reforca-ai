@@ -2131,6 +2131,32 @@
    }
   ]
  },
+ "20261229-plata-zenit": {
+  "c": [
+   "FLA"
+  ],
+  "d": "2026-12-29",
+  "f": "Folha do Leste",
+  "j": [
+   {
+    "k": "FLA",
+    "n": "Plata"
+   }
+  ],
+  "o": 0,
+  "r": "O clube russo pediu informações sobre o atacante, sem proposta. Santos e Boca Juniors também consultaram, e o Flamengo não pretende facilitar a saída.",
+  "s": "interesse",
+  "t": "Zenit consulta a situação de Plata, do Flamengo",
+  "u": "https://folhadoleste.com.br/zenit-sonda-gonzalo-plata-flamengo/",
+  "v": [
+   {
+    "de": "FLA",
+    "id": 109096,
+    "n": "Plata",
+    "para": "Zenit"
+   }
+  ]
+ },
  "20261229-tiquinho-botafogo": {
   "c": [
    "BOT"
