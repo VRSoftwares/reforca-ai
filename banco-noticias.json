@@ -1665,11 +1665,11 @@
  },
  "20261229-artur-botafogo": {
   "c": [
-   "BOT",
-   "SAO"
+   "BAH",
+   "BOT"
   ],
-  "d": "2026-12-29",
-  "f": "Itatiaia",
+  "d": "2027-01-01",
+  "f": "FogãoNET",
   "j": [
    {
     "k": "SAO",
@@ -1677,16 +1677,16 @@
    }
   ],
   "o": 0,
-  "r": "O atacante avisou nas redes sociais que não segue no São Paulo. O contrato com o Botafogo vai até 2029, e o próximo passo está indefinido.",
-  "s": "especulado",
-  "t": "Artur se despede do São Paulo e retorna ao Botafogo",
-  "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/sao-paulo-fc/artur-se-despede-do-sao-paulo-e-retorna-ao-botafogo-para-definir-futuro/",
+  "r": "O atacante voltou do empréstimo ao São Paulo, e a conversa está avançada. O valor não foi informado. Apuração de André Hernan.",
+  "s": "negociando",
+  "t": "Bahia faz proposta ao Botafogo para comprar Artur",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/bahia-formaliza-proposta-botafogo-artur/",
   "v": [
    {
-    "de": "SAO",
+    "de": "BOT",
     "id": 95799,
     "n": "Artur",
-    "para": "BOT"
+    "para": "BAH"
    }
   ]
  },
@@ -3691,6 +3691,33 @@
     "id": 50001028,
     "n": "Mandaca",
     "para": "GRE"
+   }
+  ]
+ },
+ "20270101-soteldo-fluminense": {
+  "c": [
+   "FLU"
+  ],
+  "d": "2027-01-01",
+  "f": "Lance!",
+  "j": [
+   {
+    "k": "FLU",
+    "n": "Soteldo"
+   }
+  ],
+  "o": 0,
+  "r": "Sem oferta oficial até o fim de 2026, o clube deve US$ 2 milhões ao Santos, como previa a compra. Falta definir se paga à vista ou em parcelas.",
+  "s": "negociando",
+  "t": "Soteldo segue no Fluminense, que negocia pagamento ao Santos",
+  "u": "https://www.lance.com.br/fluminense/fluminense-acerta-permanencia-de-soteldo-veja-quanto-santos-recebera.html",
+  "v": [
+   {
+    "de": "FLU",
+    "id": 87258,
+    "n": "Soteldo",
+    "para": "FLU",
+    "x": "US$ 2 milhões"
    }
   ]
  },
