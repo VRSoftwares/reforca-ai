@@ -3836,5 +3836,50 @@
     "z": "MC"
    }
   ]
+ },
+ "20270102-retornos-atletico-mg": {
+  "c": [
+   "CAM",
+   "GOI",
+   "NOV"
+  ],
+  "d": "2027-01-02",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "CAM",
+    "n": "Cadu"
+   },
+   {
+    "k": "CAM",
+    "n": "João Marcelo"
+   }
+  ],
+  "o": 1,
+  "r": "Os três voltaram de empréstimo e devem jogar o começo do Campeonato Mineiro. Cadu está na lista oficial do clube.",
+  "s": "fechado",
+  "t": "Atlético-MG reintegra Cadu, João Marcelo e Maykon Jesus",
+  "u": "https://www.antenadosnofutebol.com.br/times/cadu-voltou-atletico-mg-clube-decidiu-retorno-joao-marcelo",
+  "v": [
+   {
+    "de": "GOI",
+    "id": 50007014,
+    "n": "Cadu",
+    "para": "CAM"
+   },
+   {
+    "de": "Shabab Al-Ahli",
+    "n": "João Marcelo",
+    "para": "CAM",
+    "z": "ATA"
+   },
+   {
+    "de": "NOV",
+    "id": 50000034,
+    "n": "Maykon Jesus",
+    "para": "CAM",
+    "z": "LE"
+   }
+  ]
  }
 }

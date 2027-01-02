@@ -1,5 +1,5 @@
 {
- "em": "2027-01-02T09:28:00Z",
+ "em": "2027-01-02T11:32:00Z",
  "les": [
   {
    "fora": 1,
@@ -237,7 +237,7 @@
    "o": "Volta Redonda",
    "para": "REM",
    "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783",
-   "z": "CA"
+   "z": "ATA"
   },
   {
    "d": "2026-12-30",
@@ -406,6 +406,35 @@
    "para": "PAL",
    "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/palmeiras-retorno-raphael-veiga-2027-sexta-1",
    "z": "MC"
+  },
+  {
+   "d": "2027-01-02",
+   "f": "Antenados no Futebol",
+   "id": 50007014,
+   "kc": "b",
+   "ks": "e",
+   "para": "CAM",
+   "u": "https://www.antenadosnofutebol.com.br/times/cadu-voltou-atletico-mg-clube-decidiu-retorno-joao-marcelo"
+  },
+  {
+   "d": "2027-01-02",
+   "f": "Antenados no Futebol",
+   "kc": "b",
+   "ks": "e",
+   "n": "João Marcelo",
+   "o": "Shabab Al-Ahli",
+   "para": "CAM",
+   "u": "https://www.antenadosnofutebol.com.br/times/cadu-voltou-atletico-mg-clube-decidiu-retorno-joao-marcelo",
+   "z": "ATA"
+  },
+  {
+   "d": "2026-12-17",
+   "f": "Terra",
+   "id": 50000034,
+   "kc": "b",
+   "ks": "e",
+   "para": "CAM",
+   "u": "https://www.terra.com.br/esportes/atletico-mg/atletico-inicia-treinos-com-elenco-sub-20-para-o-mineiro-veja-lista,71f332ca4bb611670f9aa00489878c73mdumd1q2.html"
   }
  ]
 }
