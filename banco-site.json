@@ -1,5 +1,5 @@
 {
- "em": "2027-01-02T11:32:00Z",
+ "em": "2027-01-02T11:45:00Z",
  "les": [
   {
    "fora": 1,
@@ -203,11 +203,12 @@
   {
    "d": "2026-12-30",
    "f": "Jornal Opinião",
+   "i": 21,
    "n": "Carlos Hernández",
    "o": "Veraguas United",
    "para": "CRB",
    "u": "https://jornalopiniao.net/crb-contrata-quase-um-time-para-2027-confira-a-lista-de-reforcos",
-   "z": "ATA"
+   "z": "CA"
   },
   {
    "d": "2026-12-21",
@@ -226,7 +227,7 @@
    "n": "Marcinho",
    "para": "REM",
    "u": "https://diariodopara.com.br/bola/remo-anuncia-retorno-do-atacante-marcinho-apos-dez-anos-em-contrato-que-vai-ate-2028/",
-   "z": "ATA"
+   "z": "MC"
   },
   {
    "d": "2026-12-12",
@@ -237,7 +238,7 @@
    "o": "Volta Redonda",
    "para": "REM",
    "u": "https://www.oliberal.com/esportes/remo/remo-anuncia-contratacao-de-italo-carvalho-ex-atacante-do-paysandu-para-2027-1.1203783",
-   "z": "ATA"
+   "z": "CA"
   },
   {
    "d": "2026-12-30",
@@ -419,13 +420,14 @@
   {
    "d": "2027-01-02",
    "f": "Antenados no Futebol",
+   "i": 21,
    "kc": "b",
    "ks": "e",
    "n": "João Marcelo",
    "o": "Shabab Al-Ahli",
    "para": "CAM",
    "u": "https://www.antenadosnofutebol.com.br/times/cadu-voltou-atletico-mg-clube-decidiu-retorno-joao-marcelo",
-   "z": "ATA"
+   "z": "CA"
   },
   {
    "d": "2026-12-17",
