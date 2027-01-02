@@ -1063,8 +1063,8 @@
   "c": [
    "VAS"
   ],
-  "d": "2026-12-27",
-  "f": "Brasileirao.com.br",
+  "d": "2027-01-02",
+  "f": "Antenados no Futebol",
   "j": [
    {
     "k": "VAS",
@@ -1072,10 +1072,10 @@
    }
   ],
   "o": 0,
-  "r": "O atacante de 27 anos ainda precisa assinar com o clube mexicano. O Vasco mantém uma parte dos direitos econômicos.",
+  "r": "Apuração de César Luis Merlo. O atacante do Vasco ainda precisa fazer exames médicos e assinar com o clube mexicano.",
   "s": "assinar",
-  "t": "Vasco acerta a venda de Nuno Moreira ao Santos Laguna",
-  "u": "https://www.brasileirao.com.br/vasco-nuno-moreira-santos-laguna",
+  "t": "Nuno Moreira acerta três anos com o Santos Laguna",
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/santos-laguna-acerta-contrato-tres-anos-nuno-moreira",
   "v": [
    {
     "de": "VAS",
@@ -3661,6 +3661,31 @@
     "n": "Igor Julio",
     "para": "CRU",
     "z": "ZAG"
+   }
+  ]
+ },
+ "20270101-diego-reyes-flamengo": {
+  "c": [
+   "FLA"
+  ],
+  "d": "2027-01-01",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "FLA",
+    "n": "Diego Reyes"
+   }
+  ],
+  "o": 1,
+  "r": "O empréstimo do atacante mexicano terminou, e o Flamengo não usou a opção de compra. Ele se despediu em uma rede social.",
+  "s": "fechado",
+  "t": "Diego Reyes se despede do Flamengo e volta ao América-MEX",
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/flamengo-nao-renova-emprestimo-diego-reyes-america",
+  "v": [
+   {
+    "de": "FLA",
+    "n": "Diego Reyes",
+    "para": "América-MEX"
    }
   ]
  },
