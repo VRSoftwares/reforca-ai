@@ -228,6 +228,45 @@
    }
   ]
  },
+ "20261217-sandry-claudinho-cuiaba": {
+  "c": [
+   "CUI",
+   "CRI",
+   "SPT"
+  ],
+  "d": "2026-12-17",
+  "f": "VG Notícias",
+  "j": [
+   {
+    "k": "CRI",
+    "n": "Sandry"
+   },
+   {
+    "k": "SPT",
+    "n": "Claudinho"
+   }
+  ],
+  "o": 0,
+  "r": "O volante jogou 2026 pelo Criciúma, e o lateral-direito estava no Sport. O clube ainda não anunciou os dois.",
+  "s": "assinar",
+  "t": "Cuiabá acerta com Sandry e o lateral Claudinho",
+  "u": "https://www.vgnoticias.com.br/esportes/apos-ficar-sem-acesso-a-serie-a-cuiaba-reformula-elenco-para-2027/156621",
+  "v": [
+   {
+    "de": "CRI",
+    "n": "Sandry",
+    "para": "CUI",
+    "z": "VOL"
+   },
+   {
+    "de": "SPT",
+    "id": 50008016,
+    "n": "Claudinho",
+    "para": "CUI",
+    "z": "LD"
+   }
+  ]
+ },
  "20261218-douglas-mendes-cruzeiro": {
   "c": [
    "CRU",
@@ -3686,6 +3725,32 @@
     "de": "FLA",
     "n": "Diego Reyes",
     "para": "América-MEX"
+   }
+  ]
+ },
+ "20270101-guerrero-corinthians": {
+  "c": [
+   "COR"
+  ],
+  "d": "2027-01-01",
+  "f": "Depor",
+  "j": [
+   {
+    "k": "COR",
+    "n": "Guerrero"
+   }
+  ],
+  "o": 0,
+  "r": "Empresários ofereceram o atacante de 43 anos, que ficou livre do Alianza Lima. Segundo a imprensa, a diretoria recusou.",
+  "s": "especulado",
+  "t": "Guerrero é oferecido, mas Corinthians descarta a volta",
+  "u": "https://depor.com/futbol-peruano/descentralizado/alianza-lima-paolo-guerrero-sin-renovar-fue-ofrecido-al-corinthians-para-el-2027-brasileirao-noticia/",
+  "v": [
+   {
+    "de": "Alianza Lima",
+    "n": "Paolo Guerrero",
+    "para": "",
+    "z": "ATA"
    }
   ]
  },
