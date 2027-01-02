@@ -621,7 +621,7 @@ let tk_=0;
 function stats_(p,volta){const d=$('dlg'),eu=++tk_,gk=p.p==='GOL',cab=b=>{d.innerHTML=`<div class="dh"><div><h2 id="dn">${E(p.n)}</h2><p>Estatísticas por temporada</p></div><button class="btn" data-x>Fechar</button></div><div class="db" data-stats>${volta?'<button type="button" class="lk" id="tvo">Voltar</button>':''}${b}</div>`;if(volta)$('tvo').onclick=volta;foc()},foc=()=>($('tvo')||d.querySelector('[data-x]')).focus({preventScroll:true});
  cab('<p class="in" role="status">Carregando as temporadas.</p>');re_(()=>stats_(p,volta));if(!d.open){d.showModal();foc()}d.scrollTop=0;
  const aqui=()=>eu===tk_&&d.open&&d.querySelector('[data-stats]');
- tpo_(p.id).then(R=>{if(!aqui())return;if(!R.length)return cab('<p>Sem dado: nenhuma das bases usadas traz jogos deste jogador em times profissionais. Isso não quer dizer que ele não jogou.</p>');
+ tpo_(p.id).then(R=>{if(!aqui())return;if(!R.length)return cab(p.j>0?`<p>A ficha traz ${qt_(p.j,'jogo','jogos')} em ${p.per||2026}, mas as bases usadas aqui não detalham as temporadas dele.</p>`:'<p>Sem dado: nenhuma das bases usadas traz jogos deste jogador em times profissionais. Isso não quer dizer que ele não jogou.</p>');
   const T=[...new Set(R.map(r=>r[0]))],a0=Math.min(...T.map(aT_));for(let a=Math.ceil(a0);a<=2026;a++)if(!T.some(t=>Math.abs(aT_(t)-a)<=.5))T.push(String(a));T.sort((a,b)=>aT_(a)-aT_(b));
   const K=gk?[[4,'Jogos'],[7,'Gols sofridos']]:[[4,'Jogos'],[7,'Gols'],[8,'Assistências']],de=t=>R.filter(r=>r[0]===t),nT=new Set(R.map(r=>r[0])).size;let k=4,sel=T.length-1;
   const so=t=>{const L=de(t);return L.length&&(L.every(r=>r[10]==='A'||r[10]==='B')&&!L.some(r=>!r[3]))};
