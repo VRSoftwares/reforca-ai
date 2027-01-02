@@ -3455,7 +3455,7 @@
   "c": [
    "BOT"
   ],
-  "d": "2026-12-31",
+  "d": "2027-01-02",
   "f": "FogãoNET",
   "j": [
    {
@@ -3463,17 +3463,17 @@
     "n": "Medina"
    }
   ],
-  "o": 0,
-  "r": "O meia assinou a rescisão em 30 de dezembro. River Plate e Al-Gharafa também têm interesse. Apuração de Matheus Mandy.",
-  "s": "negociando",
-  "t": "Medina rescinde com o Botafogo e negocia com o Inter Miami",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/cristian-medina-assina-rescisao-contratual-nao-mais-jogador-botafogo/",
+  "o": 1,
+  "r": "O contrato iria até 2029. River Plate, Al-Gharafa e Inter Miami já sondaram o meia.",
+  "s": "fechado",
+  "t": "Botafogo oficializa a rescisão com Cristian Medina",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/botafogo-formaliza-rescisao-comum-acordo-cristian-medina/",
   "v": [
    {
     "de": "BOT",
     "id": 109987,
     "n": "Medina",
-    "para": "Inter Miami"
+    "para": ""
    }
   ]
  },
@@ -3890,6 +3890,33 @@
    }
   ]
  },
+ "20270102-kaua-moraes-botafogo": {
+  "c": [
+   "BOT",
+   "CRU"
+  ],
+  "d": "2027-01-02",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "CRU",
+    "n": "Kauã Moraes"
+   }
+  ],
+  "o": 0,
+  "r": "O lateral será cedido em definitivo, e o Cruzeiro mantém parte dos direitos, segundo o ge. Falta o anúncio.",
+  "s": "assinar",
+  "t": "Kauã Moraes vai para o Botafogo na negociação por Vitinho",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/kaua-moraes-sera-cedido-definitivo-botafogo-cruzeiro-mantera-percentual/",
+  "v": [
+   {
+    "de": "CRU",
+    "id": 143600,
+    "n": "Kauã Moraes",
+    "para": "BOT"
+   }
+  ]
+ },
  "20270102-retornos-atletico-mg": {
   "c": [
    "CAM",
@@ -3932,6 +3959,59 @@
     "n": "Maykon Jesus",
     "para": "CAM",
     "z": "LE"
+   }
+  ]
+ },
+ "20270102-segovinha-leon": {
+  "c": [
+   "BOT"
+  ],
+  "d": "2027-01-02",
+  "f": "Jornal Aurora",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Segovinha"
+   }
+  ],
+  "o": 0,
+  "r": "O meia disse a uma rádio paraguaia que já assinou. Sai livre, após o empréstimo ao América-MG.",
+  "s": "assinar",
+  "t": "Segovinha deixa o Botafogo e acerta com o León",
+  "u": "https://jornalaurora.com.br/editorias/geral/segovinha-deixa-o-botafogo-e-acerta-com-o-leon-do-mexico/",
+  "v": [
+   {
+    "de": "BOT",
+    "n": "Segovinha",
+    "para": "León"
+   }
+  ]
+ },
+ "20270102-vitinho-cruzeiro": {
+  "c": [
+   "CRU",
+   "BOT"
+  ],
+  "d": "2027-01-02",
+  "f": "FogãoNET",
+  "j": [
+   {
+    "k": "BOT",
+    "n": "Vitinho"
+   }
+  ],
+  "o": 1,
+  "r": "Contrato até junho de 2030. A venda é de cerca de € 3 milhões por 80% dos direitos.",
+  "s": "fechado",
+  "t": "Cruzeiro anuncia o lateral Vitinho, ex-Botafogo",
+  "u": "https://www.fogaonet.com/noticias-do-botafogo/cruzeiro-anuncia-vitinho-botafogo-reforco-contrato-ate-junho-2030/",
+  "v": [
+   {
+    "de": "BOT",
+    "id": 100898,
+    "n": "Vitinho",
+    "para": "CRU",
+    "x": "€ 3 milhões"
    }
   ]
  },
