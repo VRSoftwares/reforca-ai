@@ -1706,25 +1706,26 @@
    "BAH",
    "BOT"
   ],
-  "d": "2027-01-01",
-  "f": "FogãoNET",
+  "d": "2027-01-02",
+  "f": "BNews",
   "j": [
    {
-    "k": "SAO",
+    "k": "BOT",
     "n": "Artur"
    }
   ],
   "o": 0,
-  "r": "O atacante voltou do empréstimo ao São Paulo, e a conversa está avançada. O valor não foi informado. Apuração de André Hernan.",
-  "s": "negociando",
-  "t": "Bahia faz proposta ao Botafogo para comprar Artur",
-  "u": "https://www.fogaonet.com/noticias-do-botafogo/bahia-formaliza-proposta-botafogo-artur/",
+  "r": "São € 5 milhões e quatro anos de contrato. Faltam os exames e a assinatura. Apuração de André Hernan.",
+  "s": "assinar",
+  "t": "Bahia acerta a compra de Artur, do Botafogo",
+  "u": "https://www.bnews.com.br/noticias/esporte/bahia-acerta-retorno-de-atacante-por-r-30-milhoes.html",
   "v": [
    {
     "de": "BOT",
     "id": 95799,
     "n": "Artur",
-    "para": "BAH"
+    "para": "BAH",
+    "x": "€ 5 milhões"
    }
   ]
  },
@@ -3781,6 +3782,32 @@
    }
   ]
  },
+ "20270101-luiz-gustavo-athletico": {
+  "c": [
+   "CAP"
+  ],
+  "d": "2027-01-01",
+  "f": "UmDois Esportes",
+  "j": [
+   {
+    "k": "CAP",
+    "n": "L. Gustavo"
+   }
+  ],
+  "o": 1,
+  "r": "O contrato acabou e não foi renovado. O clube não explicou a decisão.",
+  "s": "fechado",
+  "t": "Athletico confirma a saída do volante Luiz Gustavo",
+  "u": "https://www.umdoisesportes.com.br/athletico/reviravolta-luiz-gustavo-saida-confirmada-fora-athletico-pr/",
+  "v": [
+   {
+    "de": "CAP",
+    "id": 71536,
+    "n": "Luiz Gustavo",
+    "para": ""
+   }
+  ]
+ },
  "20270101-mandaca-gremio": {
   "c": [
    "GRE",
@@ -3864,6 +3891,89 @@
    }
   ]
  },
+ "20270102-andre-silva-athletico": {
+  "c": [
+   "CAP",
+   "SAO"
+  ],
+  "d": "2027-01-02",
+  "f": "UmDois Esportes",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "André Silva"
+   }
+  ],
+  "o": 0,
+  "r": "A rescisão saiu na sexta-feira, e a conversa com o clube paranaense está adiantada, segundo o ge.",
+  "s": "negociando",
+  "t": "André Silva rescinde com o São Paulo e negocia com o Athletico",
+  "u": "https://www.umdoisesportes.com.br/athletico/atacante-rescinde-encaminha-acerto-athletico-pr/",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 131617,
+    "n": "André Silva",
+    "para": "CAP"
+   }
+  ]
+ },
+ "20270102-arboleda-sao-paulo": {
+  "c": [
+   "SAO"
+  ],
+  "d": "2027-01-02",
+  "f": "Gazeta Esportiva",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "Arboleda"
+   }
+  ],
+  "o": 0,
+  "r": "O Barcelona, do Equador, é o principal candidato a contratar o zagueiro, e a LDU também é citada.",
+  "s": "negociando",
+  "t": "Arboleda negocia a rescisão com o São Paulo",
+  "u": "https://gazetaesportiva.com/times/sao-paulo/mercado-da-bola-sao-paulo-negociacoes-2027",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 91573,
+    "n": "Arboleda",
+    "para": "Barcelona de Guayaquil"
+   }
+  ]
+ },
+ "20270102-carlos-vinicius-vasco": {
+  "c": [
+   "VAS",
+   "GRE"
+  ],
+  "d": "2027-01-02",
+  "f": "Antenados no Futebol",
+  "j": [
+   {
+    "k": "GRE",
+    "n": "C. Vinícius"
+   }
+  ],
+  "o": 1,
+  "r": "É o primeiro reforço do clube para 2027. Chega sem custo, porque o contrato com o Grêmio acabou.",
+  "s": "fechado",
+  "t": "Vasco anuncia o centroavante Carlos Vinícius, ex-Grêmio",
+  "troca": [
+   "Carlos Vinícius tem pré-contrato com o Vasco"
+  ],
+  "u": "https://www.antenadosnofutebol.com.br/mercado-da-bola/vasco-carlos-vinicius-primeiro-reforco-temporada-2027",
+  "v": [
+   {
+    "de": "GRE",
+    "id": 105563,
+    "n": "Carlos Vinícius",
+    "para": "VAS"
+   }
+  ]
+ },
  "20270102-felipinho-vila-nova": {
   "c": [
    "VIL"
@@ -3914,6 +4024,32 @@
     "id": 143600,
     "n": "Kauã Moraes",
     "para": "BOT"
+   }
+  ]
+ },
+ "20270102-lucas-moura-sao-paulo": {
+  "c": [
+   "SAO"
+  ],
+  "d": "2027-01-02",
+  "f": "Canal GOAT",
+  "j": [
+   {
+    "k": "SAO",
+    "n": "Lucas Moura"
+   }
+  ],
+  "o": 0,
+  "r": "O vínculo acabou em 31 de dezembro. Ele não se reapresentou, e ainda não há proposta formal.",
+  "s": "negociando",
+  "t": "Lucas Moura fica sem contrato e negocia com o São Paulo",
+  "u": "https://canalgoat.com.br/noticias/transferencias/sem-contrato-lucas-moura-fica-fora-da-reapresentacao-do-sao-paulo-e-renovacao-segue-distante.html",
+  "v": [
+   {
+    "de": "SAO",
+    "id": 70164,
+    "n": "Lucas Moura",
+    "para": "SAO"
    }
   ]
  },
