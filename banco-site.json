@@ -1,5 +1,5 @@
 {
- "em": "2027-01-02T11:45:00Z",
+ "em": "2027-01-02T13:32:00Z",
  "les": [
   {
    "fora": 1,
@@ -437,6 +437,43 @@
    "ks": "e",
    "para": "CAM",
    "u": "https://www.terra.com.br/esportes/atletico-mg/atletico-inicia-treinos-com-elenco-sub-20-para-o-mineiro-veja-lista,71f332ca4bb611670f9aa00489878c73mdumd1q2.html"
+  },
+  {
+   "d": "2027-01-02",
+   "e": 911000,
+   "f": "Arquibancada Tricolor",
+   "id": 50000004,
+   "kc": "k",
+   "ks": "v",
+   "para": "SAO",
+   "u": "https://www.arqtricolor.com/ultimas/sao-paulo-anuncia-zagueiro-patrick-2027/",
+   "x": "US$ 1 milhão"
+  },
+  {
+   "d": "2027-01-01",
+   "f": "Esporte Goiano",
+   "id": 50005010,
+   "para": "VIL",
+   "u": "https://esportegoiano.com.br/vila-nova-confirma-chegada-de-ewerthon-lateral-ex-atletico-goianiense"
+  },
+  {
+   "d": "2026-12-17",
+   "f": "Terra",
+   "id": 81005,
+   "o": "MIR",
+   "para": "VIL",
+   "u": "https://www.terra.com.br/esportes/vila-nova/vila-nova-anuncia-a-contratacao-de-ex-mirassol-para-2027,85cac743361684d39499a0a3ef25791005ok2tf4.html"
+  },
+  {
+   "d": "2027-01-02",
+   "f": "Mais Goiás",
+   "i": 24,
+   "kc": "d",
+   "n": "Felipinho",
+   "o": "Joinville",
+   "para": "VIL",
+   "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/vila-nova-acerta-contratacao-atacante-ex-joinville-chega-11-reforcos-anunciados/",
+   "z": "PE"
   }
  ]
 }

@@ -516,27 +516,26 @@
    "SAO",
    "NOV"
   ],
-  "d": "2026-12-22",
-  "f": "NSC Total",
+  "d": "2027-01-02",
+  "f": "Arquibancada Tricolor",
   "j": [
    {
-    "k": "NOV",
+    "k": "SAO",
     "n": "Patrick"
    }
   ],
-  "o": 0,
-  "r": "São cerca de € 1 milhão em duas parcelas. Falta o aval da Portuguesa, dona de 30% dos direitos.",
-  "s": "assinar",
-  "t": "São Paulo e Novorizontino acertam a venda do zagueiro Patrick",
-  "u": "https://www.nsctotal.com.br/esportes/reforco-milionario-do-sao-paulo-depende-de-tradicional-clube-da-serie-d-antes-do-atleta-assinar-contrato",
+  "o": 1,
+  "r": "O contrato vai até dezembro de 2029. Segundo a imprensa, a compra custou pouco mais de US$ 1 milhão, em parcelas.",
+  "s": "fechado",
+  "t": "São Paulo anuncia o zagueiro Patrick, ex-Novorizontino",
+  "u": "https://www.arqtricolor.com/ultimas/sao-paulo-anuncia-zagueiro-patrick-2027/",
   "v": [
    {
     "de": "NOV",
     "id": 50000004,
     "n": "Patrick",
     "para": "SAO",
-    "x": "€ 1 milhão",
-    "z": "ZE"
+    "x": "US$ 1 milhão"
    }
   ]
  },
@@ -3728,6 +3727,34 @@
    }
   ]
  },
+ "20270101-ewerthon-vila-nova": {
+  "c": [
+   "VIL",
+   "ACG"
+  ],
+  "d": "2027-01-01",
+  "f": "Esporte Goiano",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "Ewerthon"
+   }
+  ],
+  "o": 1,
+  "r": "O lateral-direito defende o clube na Série A em 2027. O tempo de contrato não foi informado.",
+  "s": "fechado",
+  "t": "Vila Nova anuncia o lateral Ewerthon, ex-Atlético-GO",
+  "u": "https://esportegoiano.com.br/vila-nova-confirma-chegada-de-ewerthon-lateral-ex-atletico-goianiense",
+  "v": [
+   {
+    "de": "ACG",
+    "id": 50005010,
+    "n": "Ewerthon",
+    "para": "VIL",
+    "z": "LD"
+   }
+  ]
+ },
  "20270101-guerrero-corinthians": {
   "c": [
    "COR"
@@ -3837,6 +3864,32 @@
    }
   ]
  },
+ "20270102-felipinho-vila-nova": {
+  "c": [
+   "VIL"
+  ],
+  "d": "2027-01-02",
+  "f": "Mais Goiás",
+  "j": [
+   {
+    "k": "VIL",
+    "n": "Felipinho"
+   }
+  ],
+  "o": 1,
+  "r": "O atacante de 24 anos estava no Joinville e assinou em definitivo até novembro de 2027.",
+  "s": "fechado",
+  "t": "Vila Nova anuncia Felipinho, 11º reforço para 2027",
+  "u": "https://www.maisgoias.com.br/esportes/futebol/mercado-da-bola/vila-nova-acerta-contratacao-atacante-ex-joinville-chega-11-reforcos-anunciados/",
+  "v": [
+   {
+    "de": "Joinville",
+    "n": "Felipinho",
+    "para": "VIL",
+    "z": "PE"
+   }
+  ]
+ },
  "20270102-retornos-atletico-mg": {
   "c": [
    "CAM",
@@ -3879,6 +3932,33 @@
     "n": "Maykon Jesus",
     "para": "CAM",
     "z": "LE"
+   }
+  ]
+ },
+ "20270102-vitinho-inter": {
+  "c": [
+   "INT",
+   "FOR"
+  ],
+  "d": "2027-01-02",
+  "f": "Correio Braziliense",
+  "j": [
+   {
+    "k": "FOR",
+    "n": "Vitinho"
+   }
+  ],
+  "o": 0,
+  "r": "O atacante pertence ao Tijuana, do México. Ainda não há proposta, e o Inter está impedido de registrar reforços.",
+  "s": "especulado",
+  "t": "Vitinho, ex-Fortaleza, é oferecido ao Internacional",
+  "u": "https://1news.correiobraziliense.com.br/noticia/917636/esportes/oferecido-ao-inter-atacante-do-tijuana-entra-no-radar-colorado-02012027",
+  "v": [
+   {
+    "de": "Tijuana",
+    "id": 9000026,
+    "n": "Vitinho",
+    "para": "INT"
    }
   ]
  }
